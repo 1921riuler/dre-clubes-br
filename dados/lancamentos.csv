@@ -1,0 +1,366 @@
+clube,ano,conta,descricao_original,valor_mil,pagina_pdf
+Flamengo,2025,rec_tv_premios,Direitos de transmissão fixos,203368,p.57
+Flamengo,2024,rec_tv_premios,Direitos de transmissão fixos,141948,p.57
+Flamengo,2025,rec_tv_premios,"Participação, exposição e performance",378797,p.57
+Flamengo,2024,rec_tv_premios,"Participação, exposição e performance",132374,p.57
+Flamengo,2025,rec_tv_premios,Mídias digitais e on demand,29388,p.57
+Flamengo,2024,rec_tv_premios,Mídias digitais e on demand,179221,p.57
+Flamengo,2025,rec_comercial,Licenciamento e royalties,131044,p.57
+Flamengo,2024,rec_comercial,Licenciamento e royalties,97720,p.57
+Flamengo,2025,rec_comercial,Patrocínio e publicidade,410252,p.57
+Flamengo,2024,rec_comercial,Patrocínio e publicidade,322507,p.57
+Flamengo,2025,rec_jogos,Bilheteria,142490,p.57
+Flamengo,2024,rec_jogos,Bilheteria,118062,p.57
+Flamengo,2025,rec_jogos,Estádio,91787,p.57
+Flamengo,2024,rec_jogos,Estádio,66673,p.57
+Flamengo,2025,rec_socios,Sócio torcedor,87699,p.57
+Flamengo,2024,rec_socios,Sócio torcedor,77766,p.57
+Flamengo,2025,rec_socios,Quadro social,35183,p.57
+Flamengo,2024,rec_socios,Quadro social,25298,p.57
+Flamengo,2025,rec_outras,Escolas esportivas,9020,p.57
+Flamengo,2024,rec_outras,Escolas esportivas,7750,p.57
+Flamengo,2025,rec_outras,Visitação (Museu e Tour Maracanã),26549,p.57
+Flamengo,2024,rec_outras,Visitação (Museu e Tour Maracanã),12126,p.57
+Flamengo,2025,rec_outras,Outros,25147,p.57
+Flamengo,2024,rec_outras,Outros,45595,p.57
+Flamengo,2025,deducoes,Impostos e contribuições,-56312,p.57
+Flamengo,2024,deducoes,Impostos e contribuições,-47149,p.57
+Flamengo,2025,deducoes,Direito de arena,-14671,p.57
+Flamengo,2024,deducoes,Direito de arena,-21029,p.57
+Flamengo,2025,pessoal,"Salários, encargos e benefícios (custo)",-525089,p.59
+Flamengo,2024,pessoal,"Salários, encargos e benefícios (custo)",-386020,p.59
+Flamengo,2025,amortizacao,Amortização de direitos sobre atletas,-243716,p.59
+Flamengo,2024,amortizacao,Amortização de direitos sobre atletas,-213309,p.59
+Flamengo,2025,jogos,Gastos com jogos e competições,-131195,p.59
+Flamengo,2024,jogos,Gastos com jogos e competições,-123229,p.59
+Flamengo,2025,pessoal,Direito de imagem,-171094,p.59
+Flamengo,2024,pessoal,Direito de imagem,-138020,p.59
+Flamengo,2025,geral,Materiais,-25814,p.59
+Flamengo,2024,geral,Materiais,-28396,p.59
+Flamengo,2025,geral,Manutenção,-19486,p.59
+Flamengo,2024,geral,Manutenção,-24607,p.59
+Flamengo,2025,geral,"Luz, telefone e gás",-4278,p.59
+Flamengo,2024,geral,"Luz, telefone e gás",-12253,p.59
+Flamengo,2025,geral,Serviços profissionais,-18402,p.59
+Flamengo,2024,geral,Serviços profissionais,-13547,p.59
+Flamengo,2025,amortizacao,Depreciação e amortização (custo),-10195,p.59
+Flamengo,2024,amortizacao,Depreciação e amortização (custo),-9731,p.59
+Flamengo,2025,geral,Água e esgoto,-12316,p.59
+Flamengo,2024,geral,Água e esgoto,-9835,p.59
+Flamengo,2025,geral,Assessorias e consultorias (custo),-6716,p.59
+Flamengo,2024,geral,Assessorias e consultorias (custo),-6151,p.59
+Flamengo,2025,geral,Frete e transportes,-443,p.59
+Flamengo,2024,geral,Frete e transportes,-207,p.59
+Flamengo,2025,geral,Outros custos,-25476,p.59
+Flamengo,2024,geral,Outros custos,-23107,p.59
+Flamengo,2025,pessoal,"Salários, encargos e benefícios (administrativo)",-89563,p.59
+Flamengo,2024,pessoal,"Salários, encargos e benefícios (administrativo)",-61819,p.59
+Flamengo,2025,geral,Acordos e provisão para contingências,-10875,p.59
+Flamengo,2024,geral,Acordos e provisão para contingências,-15237,p.59
+Flamengo,2025,geral,Assessorias e consultorias (administrativo),-19017,p.59
+Flamengo,2024,geral,Assessorias e consultorias (administrativo),-19024,p.59
+Flamengo,2025,geral,Honorários de advogados,-4151,p.59
+Flamengo,2024,geral,Honorários de advogados,-6344,p.59
+Flamengo,2025,geral,Serviços de terceiros,-7733,p.59
+Flamengo,2024,geral,Serviços de terceiros,-5574,p.59
+Flamengo,2025,geral,Outras despesas administrativas,-10946,p.59
+Flamengo,2024,geral,Outras despesas administrativas,-10492,p.59
+Flamengo,2025,geral,Despesas comerciais (nota 18),-39610,p.59
+Flamengo,2024,geral,Despesas comerciais (nota 18),-37759,p.59
+Flamengo,2025,amortizacao,Depreciação e amortização de outros ativos,-11371,p.60
+Flamengo,2024,amortizacao,Depreciação e amortização de outros ativos,-2210,p.60
+Flamengo,2025,geral,Perdas de crédito esperadas,-14647,p.60
+Flamengo,2024,geral,Perdas de crédito esperadas,-7336,p.60
+Flamengo,2025,rec_atletas,Vendas de direitos federativos,503811,p.60
+Flamengo,2024,rec_atletas,Vendas de direitos federativos,102085,p.60
+Flamengo,2025,rec_atletas,Empréstimos de atletas,1440,p.60
+Flamengo,2024,rec_atletas,Empréstimos de atletas,1902,p.60
+Flamengo,2025,rec_atletas,Mecanismo de solidariedade,13490,p.60
+Flamengo,2024,rec_atletas,Mecanismo de solidariedade,3397,p.60
+Flamengo,2025,custo_atletas,Baixa do custo de atletas negociados,-184140,p.60
+Flamengo,2024,custo_atletas,Baixa do custo de atletas negociados,-29050,p.60
+Flamengo,2025,custo_atletas,Gastos com negociação de atletas,-67241,p.60
+Flamengo,2024,custo_atletas,Gastos com negociação de atletas,-31101,p.60
+Flamengo,2025,geral,Outras despesas operacionais,-14082,p.60
+Flamengo,2024,geral,Outras despesas operacionais,-5757,p.60
+Flamengo,2025,fin_receita,Receitas financeiras,53492,p.21
+Flamengo,2024,fin_receita,Receitas financeiras,15370,p.21
+Flamengo,2025,fin_despesa,Despesas financeiras,-46501,p.21
+Flamengo,2024,fin_despesa,Despesas financeiras,-61556,p.21
+Flamengo,2025,impostos_lucro,IR e contribuição social,-14706,p.21
+Flamengo,2024,impostos_lucro,IR e contribuição social,-2546,p.21
+Flamengo,2024,arredondamento,Diferença de arredondamento da fonte,1,
+Palmeiras,2025,rec_tv_premios,Direitos de transmissão (bruto),200020,p.30-31
+Palmeiras,2024,rec_tv_premios,Direitos de transmissão (bruto),189708,p.30-31
+Palmeiras,2025,rec_tv_premios,Premiações (bruto),327110,p.30-31
+Palmeiras,2024,rec_tv_premios,Premiações (bruto),69070,p.30-31
+Palmeiras,2025,rec_comercial,Publicidade e patrocínio (bruto),213653,p.30-31
+Palmeiras,2024,rec_comercial,Publicidade e patrocínio (bruto),150252,p.30-31
+Palmeiras,2025,rec_comercial,Licenciamentos e franquias (bruto),35219,p.30-31
+Palmeiras,2024,rec_comercial,Licenciamentos e franquias (bruto),38543,p.30-31
+Palmeiras,2025,rec_jogos,Arrecadação de jogos (bruto),96896,p.30-31
+Palmeiras,2024,rec_jogos,Arrecadação de jogos (bruto),87230,p.30-31
+Palmeiras,2025,rec_jogos,Contrato de superfícies - Arena,72000,p.30-31
+Palmeiras,2024,rec_jogos,Contrato de superfícies - Arena,81900,p.30-31
+Palmeiras,2025,rec_socios,Sócio torcedor Avanti (bruto),82015,p.30-31
+Palmeiras,2024,rec_socios,Sócio torcedor Avanti (bruto),82696,p.30-31
+Palmeiras,2025,rec_socios,Arrecadação social (bruto),79709,p.30-31
+Palmeiras,2024,rec_socios,Arrecadação social (bruto),71411,p.30-31
+Palmeiras,2025,rec_outras,Incentivos fiscais e outros,3125,p.30-31
+Palmeiras,2024,rec_outras,Incentivos fiscais e outros,1854,p.30-31
+Palmeiras,2025,rec_outras,Departamentos amadores,899,p.30-31
+Palmeiras,2024,rec_outras,Departamentos amadores,792,p.30-31
+Palmeiras,2025,rec_outras,Outras receitas diversas,2429,p.30-31
+Palmeiras,2024,rec_outras,Outras receitas diversas,2844,p.30-31
+Palmeiras,2025,rec_extraordinaria,Reversão de contingências (Real Arena),0,p.30-31
+Palmeiras,2024,rec_extraordinaria,Reversão de contingências (Real Arena),71162,p.30-31
+Palmeiras,2025,rec_atletas,Negociações de atletas,602208,p.30-31
+Palmeiras,2024,rec_atletas,Negociações de atletas,440349,p.30-31
+Palmeiras,2025,deducoes,Deduções da receita (soma das notas),-86797,p.30-31
+Palmeiras,2024,deducoes,Deduções da receita (soma das notas),-80450,p.30-31
+Palmeiras,2025,pessoal,Pessoal e encargos sociais,-525829,p.1 (balanço e DRE)
+Palmeiras,2024,pessoal,Pessoal e encargos sociais,-391131,p.1 (balanço e DRE)
+Palmeiras,2025,pessoal,Direito de imagem,-113843,p.1 (balanço e DRE)
+Palmeiras,2024,pessoal,Direito de imagem,-87293,p.1 (balanço e DRE)
+Palmeiras,2025,jogos,Despesas com jogos,-53922,p.1 (balanço e DRE)
+Palmeiras,2024,jogos,Despesas com jogos,-30198,p.1 (balanço e DRE)
+Palmeiras,2025,jogos,Despesas sócio torcedor Avanti,-6982,p.1 (balanço e DRE)
+Palmeiras,2024,jogos,Despesas sócio torcedor Avanti,-5794,p.1 (balanço e DRE)
+Palmeiras,2025,geral,Despesas gerais e administrativas,-191495,p.1 (balanço e DRE)
+Palmeiras,2024,geral,Despesas gerais e administrativas,-203288,p.1 (balanço e DRE)
+Palmeiras,2025,amortizacao,Depreciação e amortização,-19958,p.1 (balanço e DRE)
+Palmeiras,2024,amortizacao,Depreciação e amortização,-18894,p.1 (balanço e DRE)
+Palmeiras,2025,amortizacao,Amortização de direitos de atletas e comissão técnica,-228169,p.1 (balanço e DRE)
+Palmeiras,2024,amortizacao,Amortização de direitos de atletas e comissão técnica,-107580,p.1 (balanço e DRE)
+Palmeiras,2025,custo_atletas,"Comissões, atletas e baixas",-106179,p.1 (balanço e DRE)
+Palmeiras,2024,custo_atletas,"Comissões, atletas e baixas",-88544,p.1 (balanço e DRE)
+Palmeiras,2025,fin_receita,Receitas financeiras,154573,p.1 (balanço e DRE)
+Palmeiras,2024,fin_receita,Receitas financeiras,93932,p.1 (balanço e DRE)
+Palmeiras,2025,fin_despesa,Despesas financeiras,-244287,p.1 (balanço e DRE)
+Palmeiras,2024,fin_despesa,Despesas financeiras,-170388,p.1 (balanço e DRE)
+Cruzeiro,2025,rec_jogos,Bilheteria,69430,p.40
+Cruzeiro,2024,rec_jogos,Bilheteria,51069,p.40
+Cruzeiro,2025,rec_socios,Programa sócio torcedor,51008,p.40
+Cruzeiro,2024,rec_socios,Programa sócio torcedor,32439,p.40
+Cruzeiro,2025,rec_comercial,Patrocínio,280010,p.40
+Cruzeiro,2024,rec_comercial,Patrocínio,50716,p.40
+Cruzeiro,2025,rec_comercial,Publicidade,26403,p.40
+Cruzeiro,2024,rec_comercial,Publicidade,7145,p.40
+Cruzeiro,2025,rec_comercial,Royalties e licenciamento,25470,p.40
+Cruzeiro,2024,rec_comercial,Royalties e licenciamento,15365,p.40
+Cruzeiro,2025,rec_tv_premios,Transmissão fixa e premiações,176486,p.40
+Cruzeiro,2024,rec_tv_premios,Transmissão fixa e premiações,138072,p.40
+Cruzeiro,2025,rec_atletas,Mecanismo de solidariedade,1855,p.40
+Cruzeiro,2024,rec_atletas,Mecanismo de solidariedade,7684,p.40
+Cruzeiro,2025,rec_atletas,Cessão temporária,1449,p.40
+Cruzeiro,2024,rec_atletas,Cessão temporária,3182,p.40
+Cruzeiro,2025,rec_outras,Outros (solidariedade e outros),3596,p.40
+Cruzeiro,2024,rec_outras,Outros (solidariedade e outros),0,p.40
+Cruzeiro,2025,rec_outras,Outros,13137,p.40
+Cruzeiro,2024,rec_outras,Outros,1920,p.40
+Cruzeiro,2025,deducoes,"Impostos, contribuições e cancelamentos",-49669,p.40
+Cruzeiro,2024,deducoes,"Impostos, contribuições e cancelamentos",-24878,p.40
+Cruzeiro,2025,pessoal,"Salários, imagem, encargos e benefícios (custo)",-362276,p.41
+Cruzeiro,2024,pessoal,"Salários, imagem, encargos e benefícios (custo)",-200355,p.41
+Cruzeiro,2025,jogos,Custos diretos e indiretos com jogos,-28384,p.41
+Cruzeiro,2024,jogos,Custos diretos e indiretos com jogos,-20788,p.41
+Cruzeiro,2025,amortizacao,Amortizações do intangível,-186647,p.41
+Cruzeiro,2024,amortizacao,Amortizações do intangível,-82317,p.41
+Cruzeiro,2025,geral,Assessoria e consultoria,-2593,p.41
+Cruzeiro,2024,geral,Assessoria e consultoria,-331,p.41
+Cruzeiro,2025,custo_atletas,Baixa do ativo intangível,-5704,p.41
+Cruzeiro,2024,custo_atletas,Baixa do ativo intangível,-8375,p.41
+Cruzeiro,2025,jogos,Viagens e hospedagens,-11290,p.41
+Cruzeiro,2024,jogos,Viagens e hospedagens,-18939,p.41
+Cruzeiro,2025,jogos,Fretamentos e passagens,-18288,p.41
+Cruzeiro,2024,jogos,Fretamentos e passagens,-28929,p.41
+Cruzeiro,2025,geral,Alimentação,-8053,p.41
+Cruzeiro,2024,geral,Alimentação,-5707,p.41
+Cruzeiro,2025,amortizacao,Depreciação,-5459,p.41
+Cruzeiro,2024,amortizacao,Depreciação,-4601,p.41
+Cruzeiro,2025,jogos,Direito de arena,-8904,p.41
+Cruzeiro,2024,jogos,Direito de arena,-6881,p.41
+Cruzeiro,2025,geral,Manutenção de campos,-1666,p.41
+Cruzeiro,2024,geral,Manutenção de campos,-2588,p.41
+Cruzeiro,2025,geral,Segurança e vigilância,-9249,p.41
+Cruzeiro,2024,geral,Segurança e vigilância,-2050,p.41
+Cruzeiro,2025,geral,Manutenção geral,-26552,p.41
+Cruzeiro,2024,geral,Manutenção geral,-11148,p.41
+Cruzeiro,2025,geral,Taxas de legalização de jogadores,-798,p.41
+Cruzeiro,2024,geral,Taxas de legalização de jogadores,-874,p.41
+Cruzeiro,2025,geral,Outros custos,-4361,p.41
+Cruzeiro,2024,geral,Outros custos,-1206,p.41
+Cruzeiro,2025,pessoal,"Salários, encargos e benefícios (administrativo)",-4601,p.42
+Cruzeiro,2024,pessoal,"Salários, encargos e benefícios (administrativo)",-13367,p.42
+Cruzeiro,2025,geral,Serviços de terceiros,-587,p.42
+Cruzeiro,2024,geral,Serviços de terceiros,-12358,p.42
+Cruzeiro,2025,amortizacao,Amortizações (administrativo),-1608,p.42
+Cruzeiro,2024,amortizacao,Amortizações (administrativo),-26644,p.42
+Cruzeiro,2025,geral,Despesas comerciais,-367,p.42
+Cruzeiro,2024,geral,Despesas comerciais,0,p.42
+Cruzeiro,2025,geral,Outras despesas administrativas,-3061,p.42
+Cruzeiro,2024,geral,Outras despesas administrativas,-12549,p.42
+Cruzeiro,2025,custo_atletas,Baixa do custo de atletas vendidos,-7324,p.42
+Cruzeiro,2024,custo_atletas,Baixa do custo de atletas vendidos,-32886,p.42
+Cruzeiro,2025,rec_outras,Outras receitas operacionais,360,p.42
+Cruzeiro,2024,rec_outras,Outras receitas operacionais,7,p.42
+Cruzeiro,2025,rec_atletas,Transferência de atletas,28364,p.42
+Cruzeiro,2024,rec_atletas,Transferência de atletas,63978,p.42
+Cruzeiro,2025,geral,Outras despesas operacionais,-533,p.42
+Cruzeiro,2024,geral,Outras despesas operacionais,-228,p.42
+Cruzeiro,2025,geral,Baixa de imobilizado,0,p.42
+Cruzeiro,2024,geral,Baixa de imobilizado,-16,p.42
+Cruzeiro,2025,fin_receita,Receitas financeiras,8068,p.43
+Cruzeiro,2024,fin_receita,Receitas financeiras,6568,p.43
+Cruzeiro,2025,fin_despesa,Despesas financeiras,-52563,p.43
+Cruzeiro,2024,fin_despesa,Despesas financeiras,-30037,p.43
+Cruzeiro,2025,arredondamento,Diferença de arredondamento da fonte,1,
+Cruzeiro,2024,arredondamento,Diferença de arredondamento da fonte,-1,
+Athletico,2025,rec_tv_premios,Televisionamento,9810,p.35
+Athletico,2024,rec_tv_premios,Televisionamento,30365,p.35
+Athletico,2025,rec_tv_premios,Premiações e participações,13866,p.35
+Athletico,2024,rec_tv_premios,Premiações e participações,27193,p.35
+Athletico,2025,rec_tv_premios,OTT - Rede Furacão,1090,p.35
+Athletico,2024,rec_tv_premios,OTT - Rede Furacão,23571,p.35
+Athletico,2025,rec_jogos,Bilheteria,13356,p.35
+Athletico,2024,rec_jogos,Bilheteria,21354,p.35
+Athletico,2025,rec_jogos,Camarote,5543,p.35
+Athletico,2024,rec_jogos,Camarote,4775,p.35
+Athletico,2025,rec_jogos,Receitas Arena,23333,p.35
+Athletico,2024,rec_jogos,Receitas Arena,22875,p.35
+Athletico,2025,rec_socios,Associados (Sócio Furacão),48435,p.35
+Athletico,2024,rec_socios,Associados (Sócio Furacão),59330,p.35
+Athletico,2025,rec_comercial,Publicidade,29265,p.35
+Athletico,2024,rec_comercial,Publicidade,15118,p.35
+Athletico,2025,rec_comercial,Patrocínios,22727,p.35
+Athletico,2024,rec_comercial,Patrocínios,20426,p.35
+Athletico,2025,rec_outras,Loterias,2354,p.35
+Athletico,2024,rec_outras,Loterias,0,p.35
+Athletico,2025,rec_outras,Loja oficial,18659,p.35
+Athletico,2024,rec_outras,Loja oficial,18974,p.35
+Athletico,2025,rec_outras,E-commerce,3077,p.35
+Athletico,2024,rec_outras,E-commerce,3366,p.35
+Athletico,2025,rec_outras,Lanchonetes,26047,p.35
+Athletico,2024,rec_outras,Lanchonetes,24374,p.35
+Athletico,2025,rec_outras,Choperia,7569,p.35
+Athletico,2024,rec_outras,Choperia,1114,p.35
+Athletico,2025,rec_outras,Escolas de futebol,1250,p.35
+Athletico,2024,rec_outras,Escolas de futebol,2353,p.35
+Athletico,2025,rec_outras,Outras receitas operacionais,6103,p.35
+Athletico,2024,rec_outras,Outras receitas operacionais,12973,p.35
+Athletico,2025,deducoes,Impostos e deduções,-19222,p.35
+Athletico,2024,deducoes,Impostos e deduções,-26881,p.35
+Athletico,2025,geral,Custo de mercadorias e camarotes,-23188,p.35
+Athletico,2024,geral,Custo de mercadorias e camarotes,-21591,p.35
+Athletico,2025,jogos,Operações de jogos,-16331,p.35
+Athletico,2024,jogos,Operações de jogos,-16896,p.35
+Athletico,2025,jogos,Operações de eventos,-10116,p.35
+Athletico,2024,jogos,Operações de eventos,-3085,p.35
+Athletico,2025,pessoal,"Salários, encargos e benefícios (atletas)",-104972,p.35
+Athletico,2024,pessoal,"Salários, encargos e benefícios (atletas)",-107629,p.35
+Athletico,2025,pessoal,Direito de imagem,-37922,p.35
+Athletico,2024,pessoal,Direito de imagem,-28537,p.35
+Athletico,2025,jogos,Viagens,-11582,p.35
+Athletico,2024,jogos,Viagens,-18838,p.35
+Athletico,2025,geral,Gastos administrativos (custo),-9295,p.35
+Athletico,2024,geral,Gastos administrativos (custo),-10048,p.35
+Athletico,2025,amortizacao,Amortização de atletas,-45796,p.35
+Athletico,2024,amortizacao,Amortização de atletas,-44127,p.35
+Athletico,2025,jogos,Custo de transmissão,-404,p.35
+Athletico,2024,jogos,Custo de transmissão,0,p.35
+Athletico,2025,pessoal,Despesas com pessoal,-38649,p.36
+Athletico,2024,pessoal,Despesas com pessoal,-36942,p.36
+Athletico,2025,amortizacao,Depreciação e amortização,-17362,p.36
+Athletico,2024,amortizacao,Depreciação e amortização,-13650,p.36
+Athletico,2025,geral,Despesas das atividades em geral,-61253,p.36
+Athletico,2024,geral,Despesas das atividades em geral,-76567,p.36
+Athletico,2025,rec_atletas,Venda de atletas,180687,p.36
+Athletico,2024,rec_atletas,Venda de atletas,272268,p.36
+Athletico,2025,rec_atletas,Transações com atletas,22614,p.36
+Athletico,2024,rec_atletas,Transações com atletas,12324,p.36
+Athletico,2025,custo_atletas,Despesas com transações de atletas,-71334,p.36
+Athletico,2024,custo_atletas,Despesas com transações de atletas,-76316,p.36
+Athletico,2025,custo_atletas,Baixa de direitos federativos,-29863,p.36
+Athletico,2024,custo_atletas,Baixa de direitos federativos,-19326,p.36
+Athletico,2025,custo_atletas,Outras despesas com atletas,-927,p.36
+Athletico,2024,custo_atletas,Outras despesas com atletas,-701,p.36
+Athletico,2025,rec_extraordinaria,Receitas não operacionais (judiciais em 2025),32415,p.37
+Athletico,2024,rec_extraordinaria,Receitas não operacionais (judiciais em 2025),2230,p.37
+Athletico,2025,geral,Despesas não operacionais,310,p.37
+Athletico,2024,geral,Despesas não operacionais,-20932,p.37
+Athletico,2025,fin_receita,Receitas financeiras,33359,p.38
+Athletico,2024,fin_receita,Receitas financeiras,13965,p.38
+Athletico,2025,fin_despesa,Despesas financeiras,-54148,p.38
+Athletico,2024,fin_despesa,Despesas financeiras,-53809,p.38
+Athletico,2025,fin_receita,Variação cambial ativa,11096,p.38
+Athletico,2024,fin_receita,Variação cambial ativa,20392,p.38
+Athletico,2025,fin_despesa,Variação cambial passiva,-18730,p.38
+Athletico,2024,fin_despesa,Variação cambial passiva,-10032,p.38
+Athletico,2025,arredondamento,Diferença de arredondamento da fonte,-5,
+Athletico,2024,arredondamento,Diferença de arredondamento da fonte,6,
+Atlético-MG,2025,rec_jogos,Bilheteria,50868,p.167-168
+Atlético-MG,2024,rec_jogos,Bilheteria,80684,p.167-168
+Atlético-MG,2025,rec_jogos,Receitas patrimoniais,60591,p.167-168
+Atlético-MG,2024,rec_jogos,Receitas patrimoniais,59853,p.167-168
+Atlético-MG,2025,rec_tv_premios,"Transmissão, imagem e premiação",183519,p.167-168
+Atlético-MG,2024,rec_tv_premios,"Transmissão, imagem e premiação",247742,p.167-168
+Atlético-MG,2025,rec_outras,Outras receitas de atividades esportivas,77064,p.167-168
+Atlético-MG,2024,rec_outras,Outras receitas de atividades esportivas,11223,p.167-168
+Atlético-MG,2025,rec_socios,Sócio torcedor,36538,p.167-168
+Atlético-MG,2024,rec_socios,Sócio torcedor,32193,p.167-168
+Atlético-MG,2025,rec_comercial,Patrocínios e marketing,47819,p.167-168
+Atlético-MG,2024,rec_comercial,Patrocínios e marketing,58463,p.167-168
+Atlético-MG,2025,rec_comercial,Venda do Manto,10393,p.167-168
+Atlético-MG,2024,rec_comercial,Venda do Manto,1003,p.167-168
+Atlético-MG,2025,rec_outras,Receitas com projetos,0,p.167-168
+Atlético-MG,2024,rec_outras,Receitas com projetos,196,p.167-168
+Atlético-MG,2025,rec_extraordinaria,Cessão de 10% de direitos futuros (2030-2074),98056,p.167-168
+Atlético-MG,2024,rec_extraordinaria,Cessão de 10% de direitos futuros (2030-2074),0,p.167-168
+Atlético-MG,2025,deducoes,Impostos e contribuições,-54093,p.167-168
+Atlético-MG,2024,deducoes,Impostos e contribuições,-45627,p.167-168
+Atlético-MG,2025,geral,Custo de mercadorias e produtos,-4487,p.167-168
+Atlético-MG,2024,geral,Custo de mercadorias e produtos,-1103,p.167-168
+Atlético-MG,2025,deducoes,Diferença sem abertura na nota 26 (total impresso das deduções maior que a soma),-1000,p.167-168
+Atlético-MG,2024,deducoes,Diferença sem abertura na nota 26 (total impresso das deduções maior que a soma),0,p.167-168
+Atlético-MG,2025,pessoal,Direito de imagem,-126064,p.169
+Atlético-MG,2024,pessoal,Direito de imagem,-79720,p.169
+Atlético-MG,2025,pessoal,Salários e encargos (futebol),-236374,p.169
+Atlético-MG,2024,pessoal,Salários e encargos (futebol),-243646,p.169
+Atlético-MG,2025,amortizacao,Amortização dos direitos econômicos,-118554,p.169
+Atlético-MG,2024,amortizacao,Amortização dos direitos econômicos,-112578,p.169
+Atlético-MG,2025,custo_atletas,Custo com atletas negociados,-30979,p.169
+Atlético-MG,2024,custo_atletas,Custo com atletas negociados,-66898,p.169
+Atlético-MG,2025,jogos,Despesas com competições,-68725,p.169
+Atlético-MG,2024,jogos,Despesas com competições,-59514,p.169
+Atlético-MG,2025,geral,Demais custos do futebol (nota 28),-52542,p.169
+Atlético-MG,2024,geral,Demais custos do futebol (nota 28),-57594,p.169
+Atlético-MG,2025,pessoal,Pessoal (patrimonial),-5040,p.169
+Atlético-MG,2024,pessoal,Pessoal (patrimonial),-3800,p.169
+Atlético-MG,2025,geral,Custos gerais (patrimonial),-27788,p.170
+Atlético-MG,2024,geral,Custos gerais (patrimonial),-21198,p.170
+Atlético-MG,2025,geral,Custos com projetos,-852,p.170
+Atlético-MG,2024,geral,Custos com projetos,-1159,p.170
+Atlético-MG,2025,geral,Despesas administrativas,-35831,p.170
+Atlético-MG,2024,geral,Despesas administrativas,-29551,p.170
+Atlético-MG,2025,amortizacao,Depreciação (administrativo),-1110,p.170
+Atlético-MG,2024,amortizacao,Depreciação (administrativo),-2730,p.170
+Atlético-MG,2025,pessoal,Pessoal (administrativo),-13235,p.170
+Atlético-MG,2024,pessoal,Pessoal (administrativo),-12906,p.170
+Atlético-MG,2025,geral,Indenizações trabalhistas,-137,p.170
+Atlético-MG,2024,geral,Indenizações trabalhistas,-429,p.170
+Atlético-MG,2025,geral,Despesas com contingências,-6281,p.170
+Atlético-MG,2024,geral,Despesas com contingências,-15613,p.170
+Atlético-MG,2025,rec_atletas,Empréstimos de atletas,2433,p.169 e 122
+Atlético-MG,2024,rec_atletas,Empréstimos de atletas,326,p.169 e 122
+Atlético-MG,2025,rec_atletas,Vendas de atletas,174046,p.169 e 122
+Atlético-MG,2024,rec_atletas,Vendas de atletas,146837,p.169 e 122
+Atlético-MG,2025,rec_atletas,Outras receitas com transferências,26486,p.169 e 122
+Atlético-MG,2024,rec_atletas,Outras receitas com transferências,35675,p.169 e 122
+Atlético-MG,2025,equivalencia,Resultado de equivalência patrimonial,-13129,p.169 e 122
+Atlético-MG,2024,equivalencia,Resultado de equivalência patrimonial,0,p.169 e 122
+Atlético-MG,2025,fin_receita,Receitas financeiras,47809,p.170
+Atlético-MG,2024,fin_receita,Receitas financeiras,38515,p.170
+Atlético-MG,2025,fin_despesa,Despesas financeiras (sem valor justo),-329349,p.170
+Atlético-MG,2024,fin_despesa,Despesas financeiras (sem valor justo),-257998,p.170
+Atlético-MG,2025,fin_valor_justo,Perda com valor justo,-572161,p.170
+Atlético-MG,2024,fin_valor_justo,Perda com valor justo,0,p.170
