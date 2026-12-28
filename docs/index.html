@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DREs dos clubes</title>
+<meta name="description" content="DREs de Flamengo, Palmeiras, Cruzeiro, Athletico e Atlético-MG em 2024 e 2025, linha a linha e no mesmo plano de contas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1210;--surface:#141d1a;--line:#26332e;--fg:#eaf1ee;--muted:#9bada6;--accent:#43c493;--hot:#ff8f6b;--warn:#f2c14e;
+--display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--body);overflow-x:clip}
+a{color:var(--accent)}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(28px,3.4vw,38px);max-width:34ch}
+.band{padding-block:clamp(24px,4vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.topo{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+.topo a{color:var(--muted);text-decoration:none}
+header h1{font-size:clamp(34px,5vw,52px);max-width:26ch;margin-top:18px}
+header p,.intro{color:var(--muted);max-width:70ch;margin:12px 0 0}
+.kpis{display:flex;flex-wrap:wrap;gap:18px 44px;margin-top:26px}
+.kpis b{display:block;font:700 44px/1 var(--display)}
+.kpis span{font-size:14px;color:var(--muted);max-width:28ch;display:block}
+.painel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:18px}
+.botoes{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.botoes button{font:600 15px var(--body);min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer}
+.botoes button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin-bottom:12px}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.br{display:grid;grid-template-columns:110px minmax(0,1fr) 90px;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.br .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.pilha{display:flex;gap:2px;height:22px}
+.pilha span{height:100%;border-radius:2px;cursor:pointer}
+.trilho{position:relative;height:20px}
+.trilho .bar{position:absolute;top:3px;height:14px;border-radius:4px}
+.trilho .zero{position:absolute;top:-4px;bottom:-4px;width:1px;background:var(--fg);opacity:.4}
+.info{min-height:24px;font-size:14px;margin-top:10px;color:var(--muted)}.info b{color:var(--fg)}
+.duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:800px){.duas{grid-template-columns:minmax(0,1fr)}}
+.pos{color:var(--accent)}.neg{color:var(--hot)}.mut{color:var(--muted)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th{font-size:13px;color:var(--muted)}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--surface);white-space:normal;min-width:170px}
+tr.total td{font-weight:600}
+tr.sub td{font-size:13px;color:var(--muted)}tr.sub td:first-child{padding-left:28px}
+td button{all:unset;cursor:pointer}td button:focus-visible{outline:3px solid var(--warn)}
+.texto{max-width:72ch}.texto li{margin:8px 0}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:600px){.br{grid-template-columns:82px minmax(0,1fr) 70px;font-size:13px}table{font-size:13px}th:first-child,td:first-child{min-width:130px}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="topo"><a href="https://1921riuler.github.io/">@1921riuler</a><span>Atualizado em 28/12/2026</span></div>
+  <h1>Sem vender jogador, Athletico e Atlético-MG não pagam a própria operação</h1>
+  <p>As demonstrações de resultado de Flamengo, Palmeiras, Cruzeiro, Athletico e Atlético-MG em 2024 e 2025, abertas linha a linha e colocadas no mesmo plano de contas.</p>
+  <div class="kpis" id="kpis"></div>
+ </div>
+</header>
+<!--publicacao-->
+<style>
+#publicacao{background:#0b1210;border-bottom:1px solid #26332e;padding:36px 16px;color:#eaf1ee;font-family:Inter,system-ui,sans-serif}
+#publicacao .pb{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+#publicacao .post{flex:0 1 460px;width:100%;max-width:460px;background:#141d1a;border:1px solid #26332e;border-radius:14px;overflow:hidden}
+#publicacao .ph{display:flex;align-items:center;gap:10px;padding:10px 14px}
+#publicacao .av{width:32px;height:32px;border-radius:50%;background:#43c493;color:#0b1210;display:grid;place-items:center;font-weight:700;font-family:'Barlow Condensed',Inter,sans-serif}
+#publicacao .ph b{font-size:.92rem}#publicacao .ph span{color:#9bada6;font-size:.8rem;margin-left:auto}
+#publicacao .car{position:relative}
+#publicacao .trk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#publicacao .trk::-webkit-scrollbar{display:none}
+#publicacao .trk img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:start;cursor:zoom-in;display:block}
+#publicacao .nv{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(11,18,16,.75);color:#eaf1ee;font-size:1.2rem;cursor:pointer}
+#publicacao .nv:hover{background:#43c493;color:#0b1210}#publicacao .nv[hidden]{display:none}
+#publicacao .pv{left:8px}#publicacao .nx{right:8px}
+#publicacao .ct{position:absolute;top:10px;right:10px;background:rgba(11,18,16,.75);border-radius:12px;padding:2px 9px;font-size:.78rem}
+#publicacao .dots{display:flex;justify-content:center;gap:6px;padding:10px 0 4px}
+#publicacao .dots i{width:7px;height:7px;border-radius:50%;background:#26332e}#publicacao .dots i.on{background:#43c493}
+#publicacao .side{flex:1 1 280px;min-width:260px}
+#publicacao h2{font-family:'Barlow Condensed',Inter,sans-serif;font-size:2rem;margin:0 0 10px}
+#publicacao .leg{color:#eaf1ee;line-height:1.6;margin:0 0 12px}
+#publicacao .tags{color:#43c493;font-size:.9rem;margin:0 0 14px}
+#publicacao .dica{color:#9bada6;font-size:.85rem;margin:0}
+#lbx{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}
+#lbx.on{display:flex}#lbx img{max-height:96vh;max-width:96vw}
+</style>
+<section id="publicacao" aria-label="Publicação"><div class="pb"><div class="post"><div class="ph"><div class="av">R</div><b>@1921riuler</b><span>Publicação</span></div><div class="car"><div class="trk" tabindex="0"><img src="publicacoes/1.png" loading="eager" alt="Quadro 1 de 3 da publicação"><img src="publicacoes/2.png" loading="lazy" alt="Quadro 2 de 3 da publicação"><img src="publicacoes/3.png" loading="lazy" alt="Quadro 3 de 3 da publicação"></div><div class="ct">1/3</div><button class="nv pv" aria-label="Quadro anterior" hidden>‹</button><button class="nv nx" aria-label="Próximo quadro">›</button></div><div class="dots"><i class="on"></i><i></i><i></i></div></div><div class="side"><h2>A análise em uma publicação</h2><p class="leg">Abri as DREs de cinco clubes, linha a linha. Sem vender jogador, Athletico e Atlético-MG não pagam a própria operação, em 2024 nem em 2025. O Flamengo é o único que se paga sem vender nos dois anos.</p><p class="tags">#futebol #financas #dados #brasileirao</p><p class="dica">Deslize ou use as setas para ver os quadros. Toque na imagem para ampliar.</p></div></div></section>
+<div id="lbx"><img alt=""></div>
+<script>
+(function(){
+ var root=document.getElementById('publicacao'),trk=root.querySelector('.trk'),im=trk.children,n=im.length;
+ var pv=root.querySelector('.pv'),nx=root.querySelector('.nx'),ct=root.querySelector('.ct'),dots=root.querySelectorAll('.dots i');
+ function at(){return Math.round(trk.scrollLeft/trk.clientWidth)}
+ function upd(){var i=at();ct.textContent=(i+1)+'/'+n;dots.forEach(function(d,k){d.classList.toggle('on',k===i)});pv.hidden=i===0;nx.hidden=i===n-1}
+ function go(i){trk.scrollTo({left:i*trk.clientWidth,behavior:'smooth'})}
+ trk.addEventListener('scroll',function(){requestAnimationFrame(upd)});
+ pv.onclick=function(){go(at()-1)};nx.onclick=function(){go(at()+1)};
+ root.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(Math.max(0,at()-1));if(e.key==='ArrowRight')go(Math.min(n-1,at()+1))});
+ var lb=document.getElementById('lbx'),li=lb.querySelector('img');
+ Array.prototype.forEach.call(im,function(x){x.onclick=function(){li.src=x.src;li.alt=x.alt;lb.classList.add('on')}});
+ lb.onclick=function(){lb.classList.remove('on')};
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+ upd();
+})();
+</script>
+<!--/publicacao-->
+
+<main>
+<div class="band"><div class="wrap botoes" role="group" aria-label="Ano" id="anos" style="margin-top:0"></div></div>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2 id="h-op"></h2>
+ <p class="intro">Saldo da operação sem venda de atletas e sem receitas que não se repetem (EBITDA recorrente), em R$ milhões. Barra para a direita: o clube se paga sem negociar o elenco.</p>
+ <div class="painel" id="op"></div>
+ <p class="intro" id="mundial"></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>O Flamengo arrecada muito mais antes de vender um só jogador</h2>
+ <p class="intro">Receita bruta por origem, em R$ milhões, antes de impostos e deduções. Toque numa faixa para ver o valor.</p>
+ <div class="botoes" role="group" aria-label="Escala" id="escala"></div>
+ <div class="painel"><div class="legenda" id="leg"></div><div id="fontes-rec"></div><div class="info" id="info" aria-live="polite"></div></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Quanto da receita recorrente vai para salários e imagem</h2>
+ <p class="intro">Pessoal, encargos e direito de imagem divididos pela receita recorrente líquida. Quanto maior, menos sobra para operar o clube.</p>
+ <div class="painel" id="folha"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Do campo ao resultado: onde cada clube ganha e perde</h2>
+ <p class="intro">Começa no saldo recorrente e soma, passo a passo, até o superávit ou prejuízo publicado. Valores em R$ milhões.</p>
+ <div class="duas" id="ponte"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>A DRE comparada, conta a conta</h2>
+ <p class="intro">Toque numa conta para abrir as linhas originais de cada clube, com a página do PDF. R$ milhões; custos aparecem negativos.</p>
+ <div class="painel scroll"><table id="dre"></table></div>
+</div></section>
+
+<section class="band"><div class="wrap texto">
+ <h2>Limites e método</h2>
+ <ul>
+  <li>Valores consolidados e nominais. O Flamengo inclui a Fla-Flu, que opera o Maracanã.</li>
+  <li>2024 é a coluna comparativa publicada com 2025 (no Palmeiras, reapresentada).</li>
+  <li>Cada clube classifica de um jeito. A comparação por conta é uma aproximação; as linhas originais ficam abertas na tabela.</li>
+  <li>Atlético-MG: o total das deduções impresso na nota 26 é R$ 1 milhão maior que a soma dos itens. A diferença está numa linha própria.</li>
+  <li>Atlético-MG: R$ 77 milhões de "outras receitas de atividades esportivas" em 2025 não são detalhados.</li>
+  <li>A transcrição é manual. A soma das linhas confere com o resultado publicado, com diferenças de até R$ 6 mil por arredondamento.</li>
+  <li><b>EBITDA:</b> resultado sem financeiro, IR, amortização, depreciação e equivalência patrimonial. <b>Recorrente:</b> também sem venda de atletas e itens extraordinários.</li>
+ </ul>
+ <h3 style="font-size:24px;margin-top:22px">Documentos originais</h3>
+ <ul id="docs"></ul>
+ <p>Código e dados: <a href="https://github.com/1921riuler/dre-clubes-br">github.com/1921riuler/dre-clubes-br</a>.</p>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">Fonte: demonstrações financeiras publicadas pelos clubes. Projeto independente, sem vínculo com eles. <a href="https://1921riuler.github.io/">Outros projetos</a>.</div></footer>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num = (v, d = 0) => (Math.abs(v) < 0.5 / 10 ** d ? 0 : v).toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d});
+const sinal = (v, d = 0) => (v >= 0.5 / 10 ** d ? '+' : '') + num(v, d);
+const cls = v => v > 0.05 ? 'pos' : v < -0.05 ? 'neg' : 'mut';
+const FONTES = [['rec_tv_premios','TV e premiações','#3987e5'],['rec_comercial','Comercial','#d95926'],['rec_jogos','Jogos e estádio','#199e70'],
+ ['rec_socios','Sócios','#c98500'],['rec_outras','Outras','#d55181'],['rec_atletas','Venda de atletas','#008300'],['rec_extraordinaria','Extraordinária','#9bada6']];
+const CONTAS = [...FONTES.map(f => f.slice(0, 2)), ['deducoes','Deduções'],['pessoal','Pessoal e imagem'],['jogos','Jogos e viagens'],['geral','Gerais e administrativas'],
+ ['custo_atletas','Custo dos atletas negociados'],['amortizacao','Amortização e depreciação'],['equivalencia','Equivalência patrimonial'],['fin_receita','Receitas financeiras'],
+ ['fin_despesa','Despesas financeiras'],['fin_valor_justo','Perda por valor justo'],['impostos_lucro','IR e contribuição social'],['arredondamento','Arredondamento da fonte']];
+let D, ano = '2025', pct = false;
+const abertas = new Set();
+
+function ind(a) {
+  const g = (...k) => k.reduce((s, x) => s + (a[x] || 0), 0);
+  const recorrente = g('rec_tv_premios','rec_comercial','rec_jogos','rec_socios','rec_outras','deducoes');
+  const resultado = g(...CONTAS.map(c => c[0]));
+  const financeiro = g('fin_receita','fin_despesa','fin_valor_justo');
+  const ebitda = resultado - financeiro - g('impostos_lucro','amortizacao','equivalencia');
+  const atletas = g('rec_atletas','custo_atletas'), extra = g('rec_extraordinaria');
+  return {recorrente, resultado, financeiro, atletas, extra, ebitdaRec: ebitda - atletas - extra, ebitda,
+    amort: g('amortizacao'), outros: g('impostos_lucro','equivalencia'), folha: -g('pessoal') / recorrente * 100};
+}
+const linhas = () => Object.entries(D.clubes).map(([n, c]) => ({n, c, ...ind(c.anos[ano])}));
+
+function divergente(el, ls, fmt) {
+  const mx = Math.max(...ls.map(l => Math.abs(l.v))) || 1, neg = ls.some(l => l.v < 0), zero = neg ? 50 : 0;
+  el.innerHTML = ls.map(l => {
+    const w = Math.abs(l.v) / mx * (neg ? 50 : 100);
+    return `<div class="br"><span>${esc(l.n)}</span><div class="trilho">${neg ? '<span class="zero" style="left:50%"></span>' : ''}<span class="bar" style="left:${l.v < 0 ? zero - w : zero}%;width:${Math.max(w, .6)}%;background:${l.cor}"></span></div><span class="v">${fmt(l.v)}</span></div>`;
+  }).join('');
+}
+
+function receitas() {
+  const ls = Object.entries(D.clubes).map(([n, c]) => {
+    const p = FONTES.map(([k, nome, cor]) => ({nome, cor, v: c.anos[ano][k] || 0})).filter(x => x.v > 0);
+    return {n, p, t: p.reduce((s, x) => s + x.v, 0)};
+  }).sort((a, b) => b.t - a.t);
+  const mx = ls[0].t;
+  $('fontes-rec').innerHTML = ls.map(l => `<div class="br"><span>${esc(l.n)}</span><div class="pilha" style="width:${pct ? 100 : l.t / mx * 100}%">${l.p.map(x => {
+    const t = `${l.n}, ${x.nome}: R$ ${num(x.v)} mi (${num(x.v / l.t * 100)}% do total)`;
+    return `<span tabindex="0" style="flex:${x.v} 1 0;background:${x.cor}" title="${esc(t)}" data-t="${esc(t)}"></span>`;
+  }).join('')}</div><span class="v">${num(l.t)}</span></div>`).join('');
+  $('fontes-rec').querySelectorAll('[data-t]').forEach(s => ['mouseenter','focus','click'].forEach(e => s.addEventListener(e, () => $('info').textContent = s.dataset.t)));
+  $('info').textContent = '';
+}
+
+function ponte() {
+  const passos = l => [['Saldo recorrente', l.ebitdaRec], ['Venda de atletas', l.atletas], ['Extraordinário', l.extra], ['Amortização', l.amort], ['Financeiro', l.financeiro], ['IR e outros', l.outros]];
+  $('ponte').innerHTML = linhas().sort((a, b) => b.resultado - a.resultado).map(l => {
+    let ac = 0;
+    const p = passos(l).filter(([, v], i) => i === 0 || Math.abs(v) >= 0.5).map(([n, v]) => { const de = ac; ac += v; return {n, v, de, ate: ac}; });
+    p.push({n: 'Resultado', v: l.resultado, de: 0, ate: l.resultado, fim: true});
+    const lo = Math.min(0, ...p.map(x => Math.min(x.de, x.ate))), hi = Math.max(0, ...p.map(x => Math.max(x.de, x.ate)));
+    const X = v => (v - lo) / (hi - lo || 1) * 100;
+    return `<div class="painel" style="margin-top:18px"><h3 style="font-size:24px">${esc(l.n)} <span class="${cls(l.resultado)}">${sinal(l.resultado)}</span></h3>` + p.map(x =>
+      `<div class="br"${x.fim ? ' style="border-top:1px solid var(--line)"' : ''}><span>${x.n}</span><div class="trilho"><span class="zero" style="left:${X(0)}%"></span><span class="bar" style="left:${X(Math.min(x.de, x.ate))}%;width:${Math.max(X(Math.max(x.de, x.ate)) - X(Math.min(x.de, x.ate)), .6)}%;background:${x.fim ? 'var(--fg)' : x.v >= 0 ? 'var(--accent)' : 'var(--hot)'}"></span></div><span class="v">${sinal(x.v)}</span></div>`).join('') + '</div>';
+  }).join('');
+}
+
+function tabela() {
+  const nomes = Object.keys(D.clubes), cel = v => v == null || Math.abs(v) < 0.0005 ? '<td class="mut">–</td>' : `<td>${num(v, 1)}</td>`;
+  let h = `<thead><tr><th>Conta (${ano})</th>${nomes.map(n => `<th>${esc(n)}</th>`).join('')}</tr></thead><tbody>`;
+  CONTAS.forEach(([k, nome]) => {
+    h += `<tr><td><button type="button" data-k="${k}" aria-expanded="${abertas.has(k)}">${abertas.has(k) ? '▾' : '▸'} ${nome}</button></td>${nomes.map(n => cel(D.clubes[n].anos[ano][k])).join('')}</tr>`;
+    if (abertas.has(k)) nomes.forEach((n, i) => D.clubes[n].linhas.filter(l => l.conta === k && l[ano]).forEach(l => {
+      h += `<tr class="sub"><td>${esc(n)}: ${esc(l.desc)}${l.pag ? ` (${esc(l.pag)})` : ''}</td>${nomes.map((_, j) => j === i ? cel(l[ano]) : '<td></td>').join('')}</tr>`;
+    }));
+  });
+  const ls = linhas();
+  [['Receita recorrente líquida','recorrente'],['EBITDA recorrente','ebitdaRec'],['EBITDA','ebitda'],['Resultado do exercício','resultado']].forEach(([n, k]) => {
+    h += `<tr class="total"><td>${n}</td>${ls.map(l => `<td class="${cls(l[k])}">${num(l[k], 1)}</td>`).join('')}</tr>`;
+  });
+  $('dre').innerHTML = h + '</tbody>';
+  $('dre').querySelectorAll('button').forEach(b => b.onclick = () => { const k = b.dataset.k; abertas.has(k) ? abertas.delete(k) : abertas.add(k); tabela(); $('dre').querySelector(`[data-k="${k}"]`).focus(); });
+}
+
+function render() {
+  const ls = linhas(), pos = ls.filter(l => l.ebitdaRec > 0).length;
+  $('h-op').textContent = `Em ${ano}, ${pos === 1 ? 'só um dos cinco clubes se pagou' : pos + ' dos cinco clubes se pagaram'} sem vender jogador`;
+  divergente($('op'), ls.sort((a, b) => b.ebitdaRec - a.ebitdaRec).map(l => ({n: l.n, v: l.ebitdaRec, cor: l.ebitdaRec >= 0 ? 'var(--accent)' : 'var(--hot)'})), v => sinal(v));
+  $('mundial').textContent = ano === '2025' ? 'Atenção: 2025 teve o Mundial de Clubes. No Palmeiras, a linha de premiações onde ele entra soma R$ 218 milhões brutos, mais que os R$ 134 milhões de saldo. O Flamengo não separa esse valor.' : '';
+  divergente($('folha'), linhas().sort((a, b) => b.folha - a.folha).map(l => ({n: l.n, v: l.folha, cor: 'var(--warn)'})), v => num(v) + '%');
+  receitas(); ponte(); tabela();
+}
+
+function botoes(el, itens, atual, ao) {
+  el.innerHTML = itens.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${v === atual}">${t}</button>`).join('');
+  el.querySelectorAll('button').forEach(b => b.onclick = () => { el.querySelectorAll('button').forEach(o => o.setAttribute('aria-pressed', o === b)); ao(b.dataset.v); });
+}
+
+fetch('dados.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
+  D = d;
+  const k = n => ind(D.clubes[n].anos['2025']);
+  $('kpis').innerHTML = [
+    [`R$ ${num(k('Flamengo').recorrente / 1000, 1)} bi`, `receita recorrente do Flamengo em 2025, ${num(k('Flamengo').recorrente / k('Athletico').recorrente)} vezes a do Athletico`],
+    [`R$ ${num(k('Palmeiras').atletas)} mi`, 'saldo do Palmeiras com atletas em 2025, já descontado o custo dos vendidos'],
+    [`${num(k('Atlético-MG').folha)}%`, 'da receita recorrente do Atlético-MG foi para salários e imagem em 2025'],
+    [`R$ ${num(-D.clubes['Atlético-MG'].anos['2025'].fin_valor_justo)} mi`, 'perda por valor justo do Atlético-MG em 2025, fora do futebol'],
+  ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+  $('leg').innerHTML = FONTES.map(([, n, c]) => `<span><i style="background:${c}"></i>${n}</span>`).join('');
+  botoes($('anos'), [['2025', '2025'], ['2024', '2024']], ano, v => { ano = v; render(); });
+  botoes($('escala'), [['0', 'Em reais'], ['1', 'Em % do total']], '0', v => { pct = v === '1'; receitas(); });
+  $('docs').innerHTML = Object.entries(D.clubes).map(([n, c]) => `<li>${esc(n)}: ${c.fontes.map(f => `<a href="${esc(f.url)}">${esc(f.doc)}</a>`).join(' · ')}</li>`).join('');
+  render();
+}).catch(e => { console.error(e); $('h-op').textContent = 'Não foi possível carregar os dados'; });
+</script>
+<script data-goatcounter="https://1921riuler.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

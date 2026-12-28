@@ -45,3 +45,12 @@ Piloto: Flamengo, Palmeiras, Cruzeiro, Athletico e Atlético-MG, exercícios 202
 - Atlético-MG: as deduções impressas na nota 26 somam R$ 1.000 mil a mais que os itens; a linha está identificada.
 - Atlético-MG: "outras receitas de atividades esportivas" (R$ 77 mi em 2025) não é detalhada e ficou em rec_outras.
 - A transcrição é manual. A trava confere o resultado final, não a classificação de cada linha.
+
+## Página
+Fica em `docs/` (GitHub Pages): https://1921riuler.github.io/dre-clubes-br/
+
+    python scripts/site.py      # docs/dados.json
+    python scripts/cartoes.py   # cartões, legenda e carrossel (usa base-futebol-br/analises/posts)
+    python -m http.server --directory docs   # ver localmente
+
+Ao mudar os dados, rever à mão as manchetes, o aviso do Mundial e a legenda, que são textos fixos.
