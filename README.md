@@ -1,8 +1,9 @@
 # DREs dos clubes brasileiros
 
 Demonstrações de resultado dos clubes, linha a linha, em um plano de contas comum.
-15 dos 20 clubes da Série A 2026, exercícios 2025 e 2024 (Mirassol só 2025).
-Sem documento de 2025 até 28/12/2026: Bragantino, Coritiba, Grêmio, Remo e Vasco SAF.
+19 dos 20 clubes da Série A 2026, exercícios 2025 e 2024 (Mirassol só 2025).
+Sem documento de 2025 até 29/12/2026: Remo (o site oficial vai até 2024).
+Onde achar: sites dos clubes (abas Institucional, Transparência ou Governança) e página de finanças da Federação Paulista.
 
 ## Arquivos
 - `dados/transcricao/<clube>.txt`: transcrição manual, um arquivo por clube (fonte dos demais).
@@ -52,6 +53,10 @@ Sem documento de 2025 até 28/12/2026: Bragantino, Coritiba, Grêmio, Remo e Vas
 - Bahia: sócios e bilheteria publicados juntos, em rec_socios. Lido da publicação em jornal (imagem).
 - Mirassol: R$ 9,4 mi de despesas operacionais sem detalhamento; o arquivo de 2024 não é comparável.
 - Internacional: negociação de atletas publicada pelo líquido.
+- Vasco: opinião com ressalva; efeitos da recuperação judicial em fin_receita e rec_extraordinaria. A nota imprime "Tour da Colina" mas não o soma.
+- Grêmio: imagem somada a federações e material (em geral), fora do comparativo de salários; Arena em rec_extraordinaria.
+- Bragantino: controlado pela Red Bull; patrocínio é 72% da receita bruta.
+- Coritiba: R$ 23 mi de outras despesas operacionais sem detalhamento.
 - A transcrição é manual. A trava confere o resultado final, não a classificação de cada linha.
 
 ## Página

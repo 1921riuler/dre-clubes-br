@@ -1,0 +1,33 @@
+resultado_publicado|35484|43592
+p.28
+rec_tv_premios|Receita de transmissão|155548|178616
+rec_tv_premios|Luvas contratuais e premiações|865|17706
+rec_socios|Quadro social e receitas patrimoniais (em 2024, juntos)|69838|99046
+rec_comercial|Receitas publicitárias e royalties|115248|77150
+rec_jogos|Jogos e locações|6450|11997
+rec_outras|Vendas Grêmio Mania e outras|33757|22150
+deducoes|Devoluções e impostos sobre vendas|-6167|-3584
+deducoes|Diferença entre a nota e a DRE|0|934
+p.29
+pessoal|Salários, benefícios e encargos (desporto)|-211779|-194295
+geral|Federações, imagem, prêmios, material esportivo e outras (sem separação)|-111434|-90052
+amortizacao|Amortização de direitos sobre atletas|-101900|-47404
+geral|Serviços de terceiros (desporto)|-6507|-6354
+jogos|Viagens e ingressos a sócios|-22746|-40768
+custo_atletas|Negociação de atletas|-18944|-22270
+geral|Custo das mercadorias da Grêmio Mania|-15726|-10977
+pessoal|Salários, benefícios e encargos (administrativo)|-36360|-37690
+amortizacao|Depreciação e amortização de imobilizado|-10359|-6327
+geral|Demais gerais e administrativas|-70952|-52968
+p.30
+rec_extraordinaria|Doações e recuperação de despesas|17584|15534
+rec_atletas|Venda de atletas e mecanismo de solidariedade|127105|106320
+custo_atletas|Baixa de direitos econômicos|-9221|-1431
+rec_outras|Festejos e aniversários|156|157
+p.8 (DRE)
+rec_extraordinaria|Doações da operação Arena|135000|0
+rec_extraordinaria|Ganho de valor justo (Arena)|248161|88995
+rec_extraordinaria|Perda por redução ao valor recuperável (Arena)|-157495|0
+p.31
+fin_receita|Receitas financeiras|34122|10598
+fin_despesa|Despesas financeiras|-128760|-71491

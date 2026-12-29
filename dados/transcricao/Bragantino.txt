@@ -1,0 +1,28 @@
+resultado_publicado|31773|31001
+p.38
+rec_comercial|Patrocínio e publicidade|397569|338807
+rec_tv_premios|Campeonatos e copas (Brasileiro, Paulista, Copa do Brasil e continentais)|134669|101396
+rec_atletas|Repasses de direitos federativos e solidariedade|11214|13693
+rec_outras|Outras receitas|6821|7803
+rec_jogos|Bilheteria|3911|7800
+deducoes|Encargos sobre receitas|-54984|-44276
+p.39-40
+pessoal|Salários e ordenados|-108347|-98857
+pessoal|Salários da comissão técnica|-23320|-42545
+pessoal|Direitos de imagem|-67742|-60103
+pessoal|Outros gastos com pessoal e encargos|-43529|-27715
+amortizacao|Amortização de atletas e empréstimos|-99023|-105572
+amortizacao|Depreciação, leasing e softwares|-24414|-14546
+jogos|Viagens e jogos|-29440|-37577
+custo_atletas|Outras despesas com negociação de atletas|-835|-3985
+geral|Serviços de terceiros e médicos|-24916|-28462
+geral|Manutenção, aluguéis e demais despesas|-56244|-50563
+p.42
+rec_atletas|Venda e empréstimo de atletas|82790|126643
+custo_atletas|Custos e despesas da venda de atletas|-54935|-45600
+geral|Outras receitas e despesas, líquidas|235|-52
+p.43
+fin_receita|Receitas financeiras|357|21568
+fin_despesa|Despesas financeiras|-3120|-12474
+p.6 (DRE)
+impostos_lucro|IR e contribuição social|-14941|-14384

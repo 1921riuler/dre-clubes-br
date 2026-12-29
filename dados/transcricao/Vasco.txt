@@ -1,0 +1,28 @@
+resultado_publicado|81218|-114682
+p.92
+rec_tv_premios|Direitos de transmissão|147061|95133
+rec_tv_premios|Receitas com premiação|65860|51682
+rec_jogos|Bilheteria e venda de jogos|58642|34227
+rec_comercial|Marketing, licenciamento e royalties|117243|59907
+rec_socios|Programa sócio torcedor|46574|53568
+rec_outras|Receitas diversas|10970|9371
+deducoes|Impostos, contribuições e outras deduções|-32471|-21548
+p.93
+pessoal|Salários, encargos e benefícios (futebol)|-208222|-155811
+pessoal|Direito de imagem|-82988|-57566
+jogos|Jogos e competições|-58573|-38336
+custo_atletas|Gastos com negociação de atletas|-23311|-15291
+amortizacao|Amortizações de direitos sobre atletas|-124676|-91932
+geral|Manutenção, serviços, material e outros|-43534|-23204
+p.94
+pessoal|Salários, encargos e benefícios (administrativo)|-24267|-23162
+amortizacao|Depreciação|-3443|-2987
+geral|Provisão para contingências|-69078|-9634
+geral|Demais gerais e administrativas|-59154|-17131
+p.95
+rec_atletas|Receita com transação de atletas|123866|170258
+custo_atletas|Custo com transação de atletas|-81257|-74826
+rec_extraordinaria|Deságios da recuperação judicial e outras|114285|694
+p.97
+fin_receita|Receitas financeiras (inclui R$ 293 mi de descontos obtidos em 2025)|312998|17702
+fin_despesa|Despesas financeiras|-105308|-75795

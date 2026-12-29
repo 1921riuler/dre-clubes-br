@@ -1,0 +1,29 @@
+resultado_publicado|-113973|-139403
+p.6 (DRE)
+rec_tv_premios|Direitos de transmissão de TV|13543|9753
+rec_socios|Mensalidades de associados|26236|22097
+rec_atletas|Transações de atletas|41408|18004
+rec_jogos|Competições e bilheteria|9156|3603
+rec_comercial|Patrocínios e subvenção|19174|17252
+rec_comercial|Receitas patrimoniais (placas, locações e royalties)|7051|9494
+rec_outras|Venda de mercadorias|12539|898
+rec_outras|Outras receitas|9819|10644
+deducoes|Tributos, taxas federativas e direito de arena|-6043|-4743
+p.32
+pessoal|Pessoal, benefícios e encargos (futebol)|-59366|-56065
+pessoal|Direito de uso de imagem|-27497|-25447
+jogos|Jogos, viagens e estadias|-10508|-9801
+custo_atletas|Cessão temporária de atletas|-5880|-2988
+geral|Serviços, material, impostos e outros custos do futebol|-3973|-4238
+p.6 (DRE)
+geral|Custo das mercadorias vendidas|-5103|-431
+amortizacao|Amortização de direitos econômicos|-18545|-21919
+custo_atletas|Formação de atletas|-236|-1505
+p.33
+pessoal|Pessoal, benefícios e encargos (administrativo)|-33964|-32419
+geral|Demais despesas administrativas e marketing|-47286|-33316
+p.6 (DRE)
+geral|Outras despesas operacionais (acordo com a associação, RJ e impostos)|-22888|-33762
+p.34
+fin_receita|Receitas financeiras|5566|4791
+fin_despesa|Despesas financeiras|-17175|-9307

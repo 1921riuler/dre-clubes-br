@@ -252,6 +252,52 @@ Botafogo,2024,fin_receita,Receitas financeiras,227690,p.75
 Botafogo,2025,fin_despesa,Despesas financeiras,-653366,p.75
 Botafogo,2024,fin_despesa,Despesas financeiras,-391415,p.75
 Botafogo,2025,arredondamento,Diferença de arredondamento da fonte,-1,
+Bragantino,2025,rec_comercial,Patrocínio e publicidade,397569,p.38
+Bragantino,2024,rec_comercial,Patrocínio e publicidade,338807,p.38
+Bragantino,2025,rec_tv_premios,"Campeonatos e copas (Brasileiro, Paulista, Copa do Brasil e continentais)",134669,p.38
+Bragantino,2024,rec_tv_premios,"Campeonatos e copas (Brasileiro, Paulista, Copa do Brasil e continentais)",101396,p.38
+Bragantino,2025,rec_atletas,Repasses de direitos federativos e solidariedade,11214,p.38
+Bragantino,2024,rec_atletas,Repasses de direitos federativos e solidariedade,13693,p.38
+Bragantino,2025,rec_outras,Outras receitas,6821,p.38
+Bragantino,2024,rec_outras,Outras receitas,7803,p.38
+Bragantino,2025,rec_jogos,Bilheteria,3911,p.38
+Bragantino,2024,rec_jogos,Bilheteria,7800,p.38
+Bragantino,2025,deducoes,Encargos sobre receitas,-54984,p.38
+Bragantino,2024,deducoes,Encargos sobre receitas,-44276,p.38
+Bragantino,2025,pessoal,Salários e ordenados,-108347,p.39-40
+Bragantino,2024,pessoal,Salários e ordenados,-98857,p.39-40
+Bragantino,2025,pessoal,Salários da comissão técnica,-23320,p.39-40
+Bragantino,2024,pessoal,Salários da comissão técnica,-42545,p.39-40
+Bragantino,2025,pessoal,Direitos de imagem,-67742,p.39-40
+Bragantino,2024,pessoal,Direitos de imagem,-60103,p.39-40
+Bragantino,2025,pessoal,Outros gastos com pessoal e encargos,-43529,p.39-40
+Bragantino,2024,pessoal,Outros gastos com pessoal e encargos,-27715,p.39-40
+Bragantino,2025,amortizacao,Amortização de atletas e empréstimos,-99023,p.39-40
+Bragantino,2024,amortizacao,Amortização de atletas e empréstimos,-105572,p.39-40
+Bragantino,2025,amortizacao,"Depreciação, leasing e softwares",-24414,p.39-40
+Bragantino,2024,amortizacao,"Depreciação, leasing e softwares",-14546,p.39-40
+Bragantino,2025,jogos,Viagens e jogos,-29440,p.39-40
+Bragantino,2024,jogos,Viagens e jogos,-37577,p.39-40
+Bragantino,2025,custo_atletas,Outras despesas com negociação de atletas,-835,p.39-40
+Bragantino,2024,custo_atletas,Outras despesas com negociação de atletas,-3985,p.39-40
+Bragantino,2025,geral,Serviços de terceiros e médicos,-24916,p.39-40
+Bragantino,2024,geral,Serviços de terceiros e médicos,-28462,p.39-40
+Bragantino,2025,geral,"Manutenção, aluguéis e demais despesas",-56244,p.39-40
+Bragantino,2024,geral,"Manutenção, aluguéis e demais despesas",-50563,p.39-40
+Bragantino,2025,rec_atletas,Venda e empréstimo de atletas,82790,p.42
+Bragantino,2024,rec_atletas,Venda e empréstimo de atletas,126643,p.42
+Bragantino,2025,custo_atletas,Custos e despesas da venda de atletas,-54935,p.42
+Bragantino,2024,custo_atletas,Custos e despesas da venda de atletas,-45600,p.42
+Bragantino,2025,geral,"Outras receitas e despesas, líquidas",235,p.42
+Bragantino,2024,geral,"Outras receitas e despesas, líquidas",-52,p.42
+Bragantino,2025,fin_receita,Receitas financeiras,357,p.43
+Bragantino,2024,fin_receita,Receitas financeiras,21568,p.43
+Bragantino,2025,fin_despesa,Despesas financeiras,-3120,p.43
+Bragantino,2024,fin_despesa,Despesas financeiras,-12474,p.43
+Bragantino,2025,impostos_lucro,IR e contribuição social,-14941,p.6 (DRE)
+Bragantino,2024,impostos_lucro,IR e contribuição social,-14384,p.6 (DRE)
+Bragantino,2025,arredondamento,Diferença de arredondamento da fonte,-3,
+Bragantino,2024,arredondamento,Diferença de arredondamento da fonte,2,
 Chapecoense,2025,rec_jogos,Bilheteria,2707,p.36
 Chapecoense,2024,rec_jogos,Bilheteria,1201,p.36
 Chapecoense,2025,rec_comercial,Patrocínio,16065,p.36
@@ -350,6 +396,52 @@ Corinthians,2025,fin_receita,Demais receitas financeiras,48957,p.96
 Corinthians,2024,fin_receita,Demais receitas financeiras,37139,p.96
 Corinthians,2025,fin_despesa,Despesas financeiras,-324492,p.96
 Corinthians,2024,fin_despesa,Despesas financeiras,-316657,p.96
+Coritiba,2025,rec_tv_premios,Direitos de transmissão de TV,13543,p.6 (DRE)
+Coritiba,2024,rec_tv_premios,Direitos de transmissão de TV,9753,p.6 (DRE)
+Coritiba,2025,rec_socios,Mensalidades de associados,26236,p.6 (DRE)
+Coritiba,2024,rec_socios,Mensalidades de associados,22097,p.6 (DRE)
+Coritiba,2025,rec_atletas,Transações de atletas,41408,p.6 (DRE)
+Coritiba,2024,rec_atletas,Transações de atletas,18004,p.6 (DRE)
+Coritiba,2025,rec_jogos,Competições e bilheteria,9156,p.6 (DRE)
+Coritiba,2024,rec_jogos,Competições e bilheteria,3603,p.6 (DRE)
+Coritiba,2025,rec_comercial,Patrocínios e subvenção,19174,p.6 (DRE)
+Coritiba,2024,rec_comercial,Patrocínios e subvenção,17252,p.6 (DRE)
+Coritiba,2025,rec_comercial,"Receitas patrimoniais (placas, locações e royalties)",7051,p.6 (DRE)
+Coritiba,2024,rec_comercial,"Receitas patrimoniais (placas, locações e royalties)",9494,p.6 (DRE)
+Coritiba,2025,rec_outras,Venda de mercadorias,12539,p.6 (DRE)
+Coritiba,2024,rec_outras,Venda de mercadorias,898,p.6 (DRE)
+Coritiba,2025,rec_outras,Outras receitas,9819,p.6 (DRE)
+Coritiba,2024,rec_outras,Outras receitas,10644,p.6 (DRE)
+Coritiba,2025,deducoes,"Tributos, taxas federativas e direito de arena",-6043,p.6 (DRE)
+Coritiba,2024,deducoes,"Tributos, taxas federativas e direito de arena",-4743,p.6 (DRE)
+Coritiba,2025,pessoal,"Pessoal, benefícios e encargos (futebol)",-59366,p.32
+Coritiba,2024,pessoal,"Pessoal, benefícios e encargos (futebol)",-56065,p.32
+Coritiba,2025,pessoal,Direito de uso de imagem,-27497,p.32
+Coritiba,2024,pessoal,Direito de uso de imagem,-25447,p.32
+Coritiba,2025,jogos,"Jogos, viagens e estadias",-10508,p.32
+Coritiba,2024,jogos,"Jogos, viagens e estadias",-9801,p.32
+Coritiba,2025,custo_atletas,Cessão temporária de atletas,-5880,p.32
+Coritiba,2024,custo_atletas,Cessão temporária de atletas,-2988,p.32
+Coritiba,2025,geral,"Serviços, material, impostos e outros custos do futebol",-3973,p.32
+Coritiba,2024,geral,"Serviços, material, impostos e outros custos do futebol",-4238,p.32
+Coritiba,2025,geral,Custo das mercadorias vendidas,-5103,p.6 (DRE)
+Coritiba,2024,geral,Custo das mercadorias vendidas,-431,p.6 (DRE)
+Coritiba,2025,amortizacao,Amortização de direitos econômicos,-18545,p.6 (DRE)
+Coritiba,2024,amortizacao,Amortização de direitos econômicos,-21919,p.6 (DRE)
+Coritiba,2025,custo_atletas,Formação de atletas,-236,p.6 (DRE)
+Coritiba,2024,custo_atletas,Formação de atletas,-1505,p.6 (DRE)
+Coritiba,2025,pessoal,"Pessoal, benefícios e encargos (administrativo)",-33964,p.33
+Coritiba,2024,pessoal,"Pessoal, benefícios e encargos (administrativo)",-32419,p.33
+Coritiba,2025,geral,Demais despesas administrativas e marketing,-47286,p.33
+Coritiba,2024,geral,Demais despesas administrativas e marketing,-33316,p.33
+Coritiba,2025,geral,"Outras despesas operacionais (acordo com a associação, RJ e impostos)",-22888,p.6 (DRE)
+Coritiba,2024,geral,"Outras despesas operacionais (acordo com a associação, RJ e impostos)",-33762,p.6 (DRE)
+Coritiba,2025,fin_receita,Receitas financeiras,5566,p.34
+Coritiba,2024,fin_receita,Receitas financeiras,4791,p.34
+Coritiba,2025,fin_despesa,Despesas financeiras,-17175,p.34
+Coritiba,2024,fin_despesa,Despesas financeiras,-9307,p.34
+Coritiba,2025,arredondamento,Diferença de arredondamento da fonte,-1,
+Coritiba,2024,arredondamento,Diferença de arredondamento da fonte,2,
 Cruzeiro,2025,rec_jogos,Bilheteria,69430,p.40
 Cruzeiro,2024,rec_jogos,Bilheteria,51069,p.40
 Cruzeiro,2025,rec_socios,Programa sócio torcedor,51008,p.40
@@ -566,6 +658,60 @@ Fluminense,2024,fin_receita,Receitas financeiras,10232,p.26
 Fluminense,2025,fin_despesa,Despesas financeiras,-168029,p.26
 Fluminense,2024,fin_despesa,Despesas financeiras,-78890,p.26
 Fluminense,2025,arredondamento,Diferença de arredondamento da fonte,1,
+Grêmio,2025,rec_tv_premios,Receita de transmissão,155548,p.28
+Grêmio,2024,rec_tv_premios,Receita de transmissão,178616,p.28
+Grêmio,2025,rec_tv_premios,Luvas contratuais e premiações,865,p.28
+Grêmio,2024,rec_tv_premios,Luvas contratuais e premiações,17706,p.28
+Grêmio,2025,rec_socios,"Quadro social e receitas patrimoniais (em 2024, juntos)",69838,p.28
+Grêmio,2024,rec_socios,"Quadro social e receitas patrimoniais (em 2024, juntos)",99046,p.28
+Grêmio,2025,rec_comercial,Receitas publicitárias e royalties,115248,p.28
+Grêmio,2024,rec_comercial,Receitas publicitárias e royalties,77150,p.28
+Grêmio,2025,rec_jogos,Jogos e locações,6450,p.28
+Grêmio,2024,rec_jogos,Jogos e locações,11997,p.28
+Grêmio,2025,rec_outras,Vendas Grêmio Mania e outras,33757,p.28
+Grêmio,2024,rec_outras,Vendas Grêmio Mania e outras,22150,p.28
+Grêmio,2025,deducoes,Devoluções e impostos sobre vendas,-6167,p.28
+Grêmio,2024,deducoes,Devoluções e impostos sobre vendas,-3584,p.28
+Grêmio,2025,deducoes,Diferença entre a nota e a DRE,0,p.28
+Grêmio,2024,deducoes,Diferença entre a nota e a DRE,934,p.28
+Grêmio,2025,pessoal,"Salários, benefícios e encargos (desporto)",-211779,p.29
+Grêmio,2024,pessoal,"Salários, benefícios e encargos (desporto)",-194295,p.29
+Grêmio,2025,geral,"Federações, imagem, prêmios, material esportivo e outras (sem separação)",-111434,p.29
+Grêmio,2024,geral,"Federações, imagem, prêmios, material esportivo e outras (sem separação)",-90052,p.29
+Grêmio,2025,amortizacao,Amortização de direitos sobre atletas,-101900,p.29
+Grêmio,2024,amortizacao,Amortização de direitos sobre atletas,-47404,p.29
+Grêmio,2025,geral,Serviços de terceiros (desporto),-6507,p.29
+Grêmio,2024,geral,Serviços de terceiros (desporto),-6354,p.29
+Grêmio,2025,jogos,Viagens e ingressos a sócios,-22746,p.29
+Grêmio,2024,jogos,Viagens e ingressos a sócios,-40768,p.29
+Grêmio,2025,custo_atletas,Negociação de atletas,-18944,p.29
+Grêmio,2024,custo_atletas,Negociação de atletas,-22270,p.29
+Grêmio,2025,geral,Custo das mercadorias da Grêmio Mania,-15726,p.29
+Grêmio,2024,geral,Custo das mercadorias da Grêmio Mania,-10977,p.29
+Grêmio,2025,pessoal,"Salários, benefícios e encargos (administrativo)",-36360,p.29
+Grêmio,2024,pessoal,"Salários, benefícios e encargos (administrativo)",-37690,p.29
+Grêmio,2025,amortizacao,Depreciação e amortização de imobilizado,-10359,p.29
+Grêmio,2024,amortizacao,Depreciação e amortização de imobilizado,-6327,p.29
+Grêmio,2025,geral,Demais gerais e administrativas,-70952,p.29
+Grêmio,2024,geral,Demais gerais e administrativas,-52968,p.29
+Grêmio,2025,rec_extraordinaria,Doações e recuperação de despesas,17584,p.30
+Grêmio,2024,rec_extraordinaria,Doações e recuperação de despesas,15534,p.30
+Grêmio,2025,rec_atletas,Venda de atletas e mecanismo de solidariedade,127105,p.30
+Grêmio,2024,rec_atletas,Venda de atletas e mecanismo de solidariedade,106320,p.30
+Grêmio,2025,custo_atletas,Baixa de direitos econômicos,-9221,p.30
+Grêmio,2024,custo_atletas,Baixa de direitos econômicos,-1431,p.30
+Grêmio,2025,rec_outras,Festejos e aniversários,156,p.30
+Grêmio,2024,rec_outras,Festejos e aniversários,157,p.30
+Grêmio,2025,rec_extraordinaria,Doações da operação Arena,135000,p.8 (DRE)
+Grêmio,2024,rec_extraordinaria,Doações da operação Arena,0,p.8 (DRE)
+Grêmio,2025,rec_extraordinaria,Ganho de valor justo (Arena),248161,p.8 (DRE)
+Grêmio,2024,rec_extraordinaria,Ganho de valor justo (Arena),88995,p.8 (DRE)
+Grêmio,2025,rec_extraordinaria,Perda por redução ao valor recuperável (Arena),-157495,p.8 (DRE)
+Grêmio,2024,rec_extraordinaria,Perda por redução ao valor recuperável (Arena),0,p.8 (DRE)
+Grêmio,2025,fin_receita,Receitas financeiras,34122,p.31
+Grêmio,2024,fin_receita,Receitas financeiras,10598,p.31
+Grêmio,2025,fin_despesa,Despesas financeiras,-128760,p.31
+Grêmio,2024,fin_despesa,Despesas financeiras,-71491,p.31
 Internacional,2025,rec_jogos,Arrecadação de jogos,20309,p.59
 Internacional,2024,rec_jogos,Arrecadação de jogos,19166,p.59
 Internacional,2025,rec_tv_premios,Cotas de TV,119646,p.59
@@ -856,6 +1002,52 @@ São Paulo,2025,fin_despesa,Despesas financeiras,-116041,p.23
 São Paulo,2024,fin_despesa,Despesas financeiras,-96671,p.23
 São Paulo,2025,fin_despesa,Resultado líquido em cotas de fundos,-23895,p.23
 São Paulo,2024,fin_despesa,Resultado líquido em cotas de fundos,-8909,p.23
+Vasco,2025,rec_tv_premios,Direitos de transmissão,147061,p.92
+Vasco,2024,rec_tv_premios,Direitos de transmissão,95133,p.92
+Vasco,2025,rec_tv_premios,Receitas com premiação,65860,p.92
+Vasco,2024,rec_tv_premios,Receitas com premiação,51682,p.92
+Vasco,2025,rec_jogos,Bilheteria e venda de jogos,58642,p.92
+Vasco,2024,rec_jogos,Bilheteria e venda de jogos,34227,p.92
+Vasco,2025,rec_comercial,"Marketing, licenciamento e royalties",117243,p.92
+Vasco,2024,rec_comercial,"Marketing, licenciamento e royalties",59907,p.92
+Vasco,2025,rec_socios,Programa sócio torcedor,46574,p.92
+Vasco,2024,rec_socios,Programa sócio torcedor,53568,p.92
+Vasco,2025,rec_outras,Receitas diversas,10970,p.92
+Vasco,2024,rec_outras,Receitas diversas,9371,p.92
+Vasco,2025,deducoes,"Impostos, contribuições e outras deduções",-32471,p.92
+Vasco,2024,deducoes,"Impostos, contribuições e outras deduções",-21548,p.92
+Vasco,2025,pessoal,"Salários, encargos e benefícios (futebol)",-208222,p.93
+Vasco,2024,pessoal,"Salários, encargos e benefícios (futebol)",-155811,p.93
+Vasco,2025,pessoal,Direito de imagem,-82988,p.93
+Vasco,2024,pessoal,Direito de imagem,-57566,p.93
+Vasco,2025,jogos,Jogos e competições,-58573,p.93
+Vasco,2024,jogos,Jogos e competições,-38336,p.93
+Vasco,2025,custo_atletas,Gastos com negociação de atletas,-23311,p.93
+Vasco,2024,custo_atletas,Gastos com negociação de atletas,-15291,p.93
+Vasco,2025,amortizacao,Amortizações de direitos sobre atletas,-124676,p.93
+Vasco,2024,amortizacao,Amortizações de direitos sobre atletas,-91932,p.93
+Vasco,2025,geral,"Manutenção, serviços, material e outros",-43534,p.93
+Vasco,2024,geral,"Manutenção, serviços, material e outros",-23204,p.93
+Vasco,2025,pessoal,"Salários, encargos e benefícios (administrativo)",-24267,p.94
+Vasco,2024,pessoal,"Salários, encargos e benefícios (administrativo)",-23162,p.94
+Vasco,2025,amortizacao,Depreciação,-3443,p.94
+Vasco,2024,amortizacao,Depreciação,-2987,p.94
+Vasco,2025,geral,Provisão para contingências,-69078,p.94
+Vasco,2024,geral,Provisão para contingências,-9634,p.94
+Vasco,2025,geral,Demais gerais e administrativas,-59154,p.94
+Vasco,2024,geral,Demais gerais e administrativas,-17131,p.94
+Vasco,2025,rec_atletas,Receita com transação de atletas,123866,p.95
+Vasco,2024,rec_atletas,Receita com transação de atletas,170258,p.95
+Vasco,2025,custo_atletas,Custo com transação de atletas,-81257,p.95
+Vasco,2024,custo_atletas,Custo com transação de atletas,-74826,p.95
+Vasco,2025,rec_extraordinaria,Deságios da recuperação judicial e outras,114285,p.95
+Vasco,2024,rec_extraordinaria,Deságios da recuperação judicial e outras,694,p.95
+Vasco,2025,fin_receita,Receitas financeiras (inclui R$ 293 mi de descontos obtidos em 2025),312998,p.97
+Vasco,2024,fin_receita,Receitas financeiras (inclui R$ 293 mi de descontos obtidos em 2025),17702,p.97
+Vasco,2025,fin_despesa,Despesas financeiras,-105308,p.97
+Vasco,2024,fin_despesa,Despesas financeiras,-75795,p.97
+Vasco,2025,arredondamento,Diferença de arredondamento da fonte,1,
+Vasco,2024,arredondamento,Diferença de arredondamento da fonte,-1,
 Vitória,2025,rec_tv_premios,Direitos de transmissão de TV,114552,p.39
 Vitória,2024,rec_tv_premios,Direitos de transmissão de TV,84237,p.39
 Vitória,2025,rec_comercial,Patrocínios e publicidades,38129,p.39
