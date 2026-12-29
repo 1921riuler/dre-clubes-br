@@ -1,0 +1,27 @@
+resultado_publicado|292395|198183
+p.30-31
+rec_tv_premios|Direitos de transmissão (bruto)|200020|189708
+rec_tv_premios|Premiações (bruto)|327110|69070
+rec_comercial|Publicidade e patrocínio (bruto)|213653|150252
+rec_comercial|Licenciamentos e franquias (bruto)|35219|38543
+rec_jogos|Arrecadação de jogos (bruto)|96896|87230
+rec_jogos|Contrato de superfícies - Arena|72000|81900
+rec_socios|Sócio torcedor Avanti (bruto)|82015|82696
+rec_socios|Arrecadação social (bruto)|79709|71411
+rec_outras|Incentivos fiscais e outros|3125|1854
+rec_outras|Departamentos amadores|899|792
+rec_outras|Outras receitas diversas|2429|2844
+rec_extraordinaria|Reversão de contingências (Real Arena)|0|71162
+rec_atletas|Negociações de atletas|602208|440349
+deducoes|Deduções da receita (soma das notas)|-86797|-80450
+p.1 (balanço e DRE)
+pessoal|Pessoal e encargos sociais|-525829|-391131
+pessoal|Direito de imagem|-113843|-87293
+jogos|Despesas com jogos|-53922|-30198
+jogos|Despesas sócio torcedor Avanti|-6982|-5794
+geral|Despesas gerais e administrativas|-191495|-203288
+amortizacao|Depreciação e amortização|-19958|-18894
+amortizacao|Amortização de direitos de atletas e comissão técnica|-228169|-107580
+custo_atletas|Comissões, atletas e baixas|-106179|-88544
+fin_receita|Receitas financeiras|154573|93932
+fin_despesa|Despesas financeiras|-244287|-170388

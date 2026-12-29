@@ -1,9 +1,11 @@
 # DREs dos clubes brasileiros
 
 Demonstrações de resultado dos clubes, linha a linha, em um plano de contas comum.
-Piloto: Flamengo, Palmeiras, Cruzeiro, Athletico e Atlético-MG, exercícios 2024 e 2025.
+15 dos 20 clubes da Série A 2026, exercícios 2025 e 2024 (Mirassol só 2025).
+Sem documento de 2025 até 28/12/2026: Bragantino, Coritiba, Grêmio, Remo e Vasco SAF.
 
 ## Arquivos
+- `dados/transcricao/<clube>.txt`: transcrição manual, um arquivo por clube (fonte dos demais).
 - `dados/lancamentos.csv`: cada linha com a descrição original, o valor (R$ mil) e a página do PDF.
 - `dados/dre_padronizada.csv`: conta x clube-ano (R$ mil).
 - `dados/indicadores.csv`: indicadores comparáveis (R$ milhões).
@@ -39,11 +41,17 @@ Piloto: Flamengo, Palmeiras, Cruzeiro, Athletico e Atlético-MG, exercícios 202
 
 ## Limites de comparação
 - Valores **consolidados** e nominais. O Flamengo consolidado inclui a Fla-Flu (Maracanã).
-- 2024 é a coluna comparativa do relatório de 2025 (no Palmeiras, reapresentada).
+- 2024 é a coluna comparativa do relatório de 2025 (em alguns clubes, reapresentada).
 - 2025 inclui o Mundial de Clubes em premiações (Flamengo e Palmeiras): não é receita de todo ano.
 - Cada clube classifica de um jeito. No Palmeiras, "despesas gerais" pode conter itens que outros abrem em jogos.
 - Atlético-MG: as deduções impressas na nota 26 somam R$ 1.000 mil a mais que os itens; a linha está identificada.
 - Atlético-MG: "outras receitas de atividades esportivas" (R$ 77 mi em 2025) não é detalhada e ficou em rec_outras.
+- Botafogo: auditor se absteve de opinar. Internacional: opinião com ressalva. São Paulo: contas reprovadas no Conselho.
+- Corinthians: o desconto de R$ 217 mi em parcelamento tributário (questionado pelo auditor) está em fin_receita.
+- Santos: receita bruta com atletas reconstruída (saldo líquido + custos); há receita e despesa de voluntariado sem efeito caixa.
+- Bahia: sócios e bilheteria publicados juntos, em rec_socios. Lido da publicação em jornal (imagem).
+- Mirassol: R$ 9,4 mi de despesas operacionais sem detalhamento; o arquivo de 2024 não é comparável.
+- Internacional: negociação de atletas publicada pelo líquido.
 - A transcrição é manual. A trava confere o resultado final, não a classificação de cada linha.
 
 ## Página
@@ -53,4 +61,4 @@ Fica em `docs/` (GitHub Pages): https://1921riuler.github.io/dre-clubes-br/
     python scripts/cartoes.py   # cartões, legenda e carrossel (usa base-futebol-br/analises/posts)
     python -m http.server --directory docs   # ver localmente
 
-Ao mudar os dados, rever à mão as manchetes, o aviso do Mundial e a legenda, que são textos fixos.
+Ao mudar os dados, rever à mão as manchetes, o aviso do Mundial e as notas dos cartões, que são textos fixos.

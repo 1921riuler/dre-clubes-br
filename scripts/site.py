@@ -4,7 +4,8 @@ import csv, json, pathlib
 R = pathlib.Path(__file__).resolve().parents[1]
 le = lambda p: list(csv.DictReader(open(R / p, encoding='utf-8')))
 lanc = le('dados/lancamentos.csv')
-natureza = {'Flamengo': 'associativo', 'Palmeiras': 'associativo', 'Athletico': 'associativo', 'Cruzeiro': 'SAF', 'Atlético-MG': 'SAF'}
+natureza = {c: 'associativo' for c in sorted({x['clube'] for x in lanc})}
+natureza.update({c: 'SAF' for c in ('Atlético-MG', 'Bahia', 'Botafogo', 'Cruzeiro')})
 
 clubes = {}
 for c in natureza:

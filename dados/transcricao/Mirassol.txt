@@ -1,0 +1,23 @@
+resultado_publicado|67711|-
+p.2 (notas)
+rec_tv_premios|Direitos de transmissão de TV|125548|-
+rec_comercial|Patrocínio e publicidade|24722|-
+rec_atletas|Transferência de atletas|16311|-
+rec_jogos|Bilheteria e atividades de jogos|12149|-
+rec_outras|Outras receitas|1233|-
+pessoal|Pessoal e encargos sociais|-50703|-
+pessoal|Premiações e prêmios|-22100|-
+custo_atletas|Comissões e transferências|-10110|-
+geral|Manutenção e suporte operacional|-9738|-
+pessoal|Direitos de imagem (adicional)|-4743|-
+geral|Outras despesas operacionais|-4093|-
+p.DRE
+geral|Despesas operacionais sem abertura na nota 2 (DRE maior que a nota)|-9384|-
+p.3 (notas)
+amortizacao|Encargos de amortização|-2402|-
+geral|Demais despesas administrativas|-4861|-
+p.DRE
+rec_outras|Outras receitas (despesas) líquidas|161|-
+fin_receita|Receitas financeiras|7051|-
+fin_despesa|Despesas financeiras|-532|-
+custo_atletas|Custo na transferência de atletas|-800|-

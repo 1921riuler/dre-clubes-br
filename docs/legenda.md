@@ -1,3 +1,3 @@
-Abri as DREs de cinco clubes, linha a linha. Sem vender jogador, Athletico e Atlético-MG não pagam a própria operação, em 2024 nem em 2025. O Flamengo é o único que se paga sem vender nos dois anos.
+Abri as DREs de 15 clubes da Série A, linha a linha. Sem vender jogador, 9 não pagaram a própria operação em 2025. Em 2024, só o Flamengo se pagava.
 
 #futebol #financas #dados #brasileirao

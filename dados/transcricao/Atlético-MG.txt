@@ -1,0 +1,39 @@
+resultado_publicado|-882109|-299354
+p.167-168
+rec_jogos|Bilheteria|50868|80684
+rec_jogos|Receitas patrimoniais|60591|59853
+rec_tv_premios|Transmissão, imagem e premiação|183519|247742
+rec_outras|Outras receitas de atividades esportivas|77064|11223
+rec_socios|Sócio torcedor|36538|32193
+rec_comercial|Patrocínios e marketing|47819|58463
+rec_comercial|Venda do Manto|10393|1003
+rec_outras|Receitas com projetos|0|196
+rec_extraordinaria|Cessão de 10% de direitos futuros (2030-2074)|98056|0
+deducoes|Impostos e contribuições|-54093|-45627
+geral|Custo de mercadorias e produtos|-4487|-1103
+deducoes|Diferença sem abertura na nota 26 (total impresso das deduções maior que a soma)|-1000|0
+p.169
+pessoal|Direito de imagem|-126064|-79720
+pessoal|Salários e encargos (futebol)|-236374|-243646
+amortizacao|Amortização dos direitos econômicos|-118554|-112578
+custo_atletas|Custo com atletas negociados|-30979|-66898
+jogos|Despesas com competições|-68725|-59514
+geral|Demais custos do futebol (nota 28)|-52542|-57594
+pessoal|Pessoal (patrimonial)|-5040|-3800
+p.170
+geral|Custos gerais (patrimonial)|-27788|-21198
+geral|Custos com projetos|-852|-1159
+geral|Despesas administrativas|-35831|-29551
+amortizacao|Depreciação (administrativo)|-1110|-2730
+pessoal|Pessoal (administrativo)|-13235|-12906
+geral|Indenizações trabalhistas|-137|-429
+geral|Despesas com contingências|-6281|-15613
+p.169 e 122
+rec_atletas|Empréstimos de atletas|2433|326
+rec_atletas|Vendas de atletas|174046|146837
+rec_atletas|Outras receitas com transferências|26486|35675
+equivalencia|Resultado de equivalência patrimonial|-13129|0
+p.170
+fin_receita|Receitas financeiras|47809|38515
+fin_despesa|Despesas financeiras (sem valor justo)|-329349|-257998
+fin_valor_justo|Perda com valor justo|-572161|0

@@ -1,0 +1,37 @@
+resultado_publicado|-290898|-266817
+p.67
+rec_tv_premios|Televisionamento|111175|100982
+rec_tv_premios|Premiação e participação em competições|269091|257504
+rec_jogos|Bilheteria|17494|36356
+rec_comercial|Patrocínios, publicidade, mídias e licenciamento|95690|59088
+rec_socios|Sócio torcedor (Camisa 7 e Camisa 6)|52473|48620
+rec_atletas|Cessão temporária e mecanismo de solidariedade|12596|4362
+rec_jogos|Locações e operação de estádio|23773|24233
+rec_outras|Venda de mercadorias e outros|72742|76177
+deducoes|Impostos, direito de arena e outras deduções|-81027|-55051
+p.72
+geral|Custo de venda de mercadorias|-21694|-22533
+pessoal|Salários, encargos e benefícios (custo)|-232577|-289999
+amortizacao|Amortização de atletas|-236827|-129518
+custo_atletas|Baixas de intangíveis|-4341|0
+jogos|Custo de campeonato|-12438|-23907
+custo_atletas|Custo de transação de atletas|-24864|-12146
+jogos|Custo de logística|-23701|-35683
+geral|Materiais|-2431|-1742
+pessoal|Direito de imagem|-102163|-82501
+geral|Outros custos|-14218|-10555
+p.73
+pessoal|Salários, encargos e benefícios (administrativo)|-103401|-67512
+amortizacao|Depreciação e amortização|-9514|-6164
+geral|Despesas com contingências|-13179|-713
+geral|Demais despesas gerais e administrativas|-92449|-71515
+rec_extraordinaria|Recuperação de gastos (obrigações revertidas)|50490|48843
+rec_outras|Outras receitas operacionais|2046|380
+p.32
+geral|Outras despesas operacionais|-498|-622
+p.74
+rec_atletas|Cessão definitiva de atletas|733361|96356
+custo_atletas|Solidariedade, baixa e despesas na cessão|-448843|-45832
+p.75
+fin_receita|Receitas financeiras|345703|227690
+fin_despesa|Despesas financeiras|-653366|-391415

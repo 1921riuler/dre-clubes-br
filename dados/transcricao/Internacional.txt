@@ -1,0 +1,39 @@
+resultado_publicado|8972|-34499
+p.59
+rec_jogos|Arrecadação de jogos|20309|19166
+rec_tv_premios|Cotas de TV|119646|88914
+rec_comercial|Patrocínios|83038|62647
+rec_socios|Sociais|98479|85746
+rec_outras|Estacionamento, locações, promoções, loteria e indenizações|2930|3714
+rec_comercial|Publicidade|43985|12411
+rec_comercial|Licença de logomarca|19561|12736
+rec_tv_premios|Premiações|81939|53209
+deducoes|Deduções|-73132|-28339
+p.60 (custos)
+pessoal|Pessoal e benefícios|-168968|-191534
+pessoal|Direito de imagens|-72651|-64246
+custo_atletas|Empréstimos de atletas|-2327|-25
+custo_atletas|Baixa de direitos federativos|-14962|-7015
+amortizacao|Amortização de atletas|-81521|-77700
+amortizacao|Amortização de recompra de direitos de TV|-1826|0
+jogos|Logística|-21492|-21634
+geral|Serviços de terceiros e de apoio|-13760|-8545
+geral|Material, aluguéis, energia, comunicação e tarefas|-9120|-10147
+pessoal|Gratificações de atletas|-6377|-5132
+geral|Obrigações legais|-42718|-29311
+geral|Recuperação de custos|17652|27350
+amortizacao|Depreciação|-1080|-963
+custo_atletas|Intermediação|-2740|-4082
+geral|Promoção comercial|-128|-23
+jogos|Futebol feminino|-15211|-11420
+p.60 (despesas)
+geral|Despesas comerciais|-13287|-11191
+geral|Despesas gerais e administrativas|-76720|-64845
+p.61
+rec_atletas|Negociação de atletas (líquido)|185600|178210
+geral|Alienação de bens|-329|-2506
+rec_outras|Realização da cessão por direito de exploração|19518|19539
+rec_outras|Outras receitas operacionais|0|4619
+fin_despesa|Despesas financeiras|-157718|-115143
+fin_receita|Renegociação de dívidas tributárias|59435|8
+fin_receita|Demais receitas financeiras|32948|51033

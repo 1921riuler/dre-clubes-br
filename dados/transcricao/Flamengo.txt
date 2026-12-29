@@ -1,0 +1,50 @@
+resultado_publicado|343171|-2600
+p.57
+rec_tv_premios|Direitos de transmissão fixos|203368|141948
+rec_tv_premios|Participação, exposição e performance|378797|132374
+rec_tv_premios|Mídias digitais e on demand|29388|179221
+rec_comercial|Licenciamento e royalties|131044|97720
+rec_comercial|Patrocínio e publicidade|410252|322507
+rec_jogos|Bilheteria|142490|118062
+rec_jogos|Estádio|91787|66673
+rec_socios|Sócio torcedor|87699|77766
+rec_socios|Quadro social|35183|25298
+rec_outras|Escolas esportivas|9020|7750
+rec_outras|Visitação (Museu e Tour Maracanã)|26549|12126
+rec_outras|Outros|25147|45595
+deducoes|Impostos e contribuições|-56312|-47149
+deducoes|Direito de arena|-14671|-21029
+p.59
+pessoal|Salários, encargos e benefícios (custo)|-525089|-386020
+amortizacao|Amortização de direitos sobre atletas|-243716|-213309
+jogos|Gastos com jogos e competições|-131195|-123229
+pessoal|Direito de imagem|-171094|-138020
+geral|Materiais|-25814|-28396
+geral|Manutenção|-19486|-24607
+geral|Luz, telefone e gás|-4278|-12253
+geral|Serviços profissionais|-18402|-13547
+amortizacao|Depreciação e amortização (custo)|-10195|-9731
+geral|Água e esgoto|-12316|-9835
+geral|Assessorias e consultorias (custo)|-6716|-6151
+geral|Frete e transportes|-443|-207
+geral|Outros custos|-25476|-23107
+pessoal|Salários, encargos e benefícios (administrativo)|-89563|-61819
+geral|Acordos e provisão para contingências|-10875|-15237
+geral|Assessorias e consultorias (administrativo)|-19017|-19024
+geral|Honorários de advogados|-4151|-6344
+geral|Serviços de terceiros|-7733|-5574
+geral|Outras despesas administrativas|-10946|-10492
+geral|Despesas comerciais (nota 18)|-39610|-37759
+p.60
+amortizacao|Depreciação e amortização de outros ativos|-11371|-2210
+geral|Perdas de crédito esperadas|-14647|-7336
+rec_atletas|Vendas de direitos federativos|503811|102085
+rec_atletas|Empréstimos de atletas|1440|1902
+rec_atletas|Mecanismo de solidariedade|13490|3397
+custo_atletas|Baixa do custo de atletas negociados|-184140|-29050
+custo_atletas|Gastos com negociação de atletas|-67241|-31101
+geral|Outras despesas operacionais|-14082|-5757
+p.21
+fin_receita|Receitas financeiras|53492|15370
+fin_despesa|Despesas financeiras|-46501|-61556
+impostos_lucro|IR e contribuição social|-14706|-2546

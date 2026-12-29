@@ -1,0 +1,30 @@
+resultado_publicado|-79396|-105206
+p.16
+rec_jogos|Bilheterias e cotas de participação|32326|34342
+rec_tv_premios|Transmissões televisivas|156172|55481
+rec_comercial|Publicidade|142433|89114
+rec_socios|Manutenção e frequência|57224|28032
+rec_outras|Aluguéis|1374|827
+rec_outras|Timemania|600|600
+rec_outras|Voluntariado obtido (sem efeito no caixa)|1620|1620
+rec_outras|Receitas diversas|98239|42027
+p.51-53 (líquido da p.16 aberto em bruto e custo)
+rec_atletas|Negociação de atletas (bruto)|188517|207719
+custo_atletas|Custos com negociação de atletas|-53583|-80691
+p.16
+pessoal|Pessoal e encargos (esportes)|-261412|-157818
+jogos|Jogos e bonificações|-31513|-31550
+pessoal|Direitos de imagem e arena|-102278|-29411
+amortizacao|Amortização de gastos com atletas|-91272|-43944
+geral|Outros custos|-72450|-34938
+pessoal|Pessoal e encargos (administrativo)|-19543|-17270
+geral|Gerais e administrativas|-11386|-28260
+geral|Serviços profissionais|-13071|-8636
+amortizacao|Depreciações|-2499|-2563
+amortizacao|Amortização de software|-420|-412
+geral|Serviços prestados por voluntariado|-1620|-1620
+geral|Outras receitas (despesas) líquidas|-20946|-54882
+fin_despesa|Atualizações monetárias de tributos|-37905|-21769
+fin_despesa|Juros sobre empréstimos|-28122|-13880
+fin_despesa|Outras despesas financeiras|-86970|-66832
+fin_receita|Outras receitas financeiras|77089|29508

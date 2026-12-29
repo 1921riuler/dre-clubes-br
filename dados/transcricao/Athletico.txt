@@ -1,0 +1,45 @@
+resultado_publicado|-58134|23439
+p.35
+rec_tv_premios|Televisionamento|9810|30365
+rec_tv_premios|Premiações e participações|13866|27193
+rec_tv_premios|OTT - Rede Furacão|1090|23571
+rec_jogos|Bilheteria|13356|21354
+rec_jogos|Camarote|5543|4775
+rec_jogos|Receitas Arena|23333|22875
+rec_socios|Associados (Sócio Furacão)|48435|59330
+rec_comercial|Publicidade|29265|15118
+rec_comercial|Patrocínios|22727|20426
+rec_outras|Loterias|2354|0
+rec_outras|Loja oficial|18659|18974
+rec_outras|E-commerce|3077|3366
+rec_outras|Lanchonetes|26047|24374
+rec_outras|Choperia|7569|1114
+rec_outras|Escolas de futebol|1250|2353
+rec_outras|Outras receitas operacionais|6103|12973
+deducoes|Impostos e deduções|-19222|-26881
+geral|Custo de mercadorias e camarotes|-23188|-21591
+jogos|Operações de jogos|-16331|-16896
+jogos|Operações de eventos|-10116|-3085
+pessoal|Salários, encargos e benefícios (atletas)|-104972|-107629
+pessoal|Direito de imagem|-37922|-28537
+jogos|Viagens|-11582|-18838
+geral|Gastos administrativos (custo)|-9295|-10048
+amortizacao|Amortização de atletas|-45796|-44127
+jogos|Custo de transmissão|-404|0
+p.36
+pessoal|Despesas com pessoal|-38649|-36942
+amortizacao|Depreciação e amortização|-17362|-13650
+geral|Despesas das atividades em geral|-61253|-76567
+rec_atletas|Venda de atletas|180687|272268
+rec_atletas|Transações com atletas|22614|12324
+custo_atletas|Despesas com transações de atletas|-71334|-76316
+custo_atletas|Baixa de direitos federativos|-29863|-19326
+custo_atletas|Outras despesas com atletas|-927|-701
+p.37
+rec_extraordinaria|Receitas não operacionais (judiciais em 2025)|32415|2230
+geral|Despesas não operacionais|310|-20932
+p.38
+fin_receita|Receitas financeiras|33359|13965
+fin_despesa|Despesas financeiras|-54148|-53809
+fin_receita|Variação cambial ativa|11096|20392
+fin_despesa|Variação cambial passiva|-18730|-10032

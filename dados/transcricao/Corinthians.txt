@@ -1,0 +1,32 @@
+resultado_publicado|-143441|-181766
+p.91-93
+rec_tv_premios|Direitos de TV|233855|232777
+rec_jogos|Matchday (bilheteria)|118597|94081
+rec_tv_premios|Participação e premiações|128825|51343
+rec_comercial|Comerciais|252163|277626
+rec_jogos|Locação de espaço|2227|2218
+rec_socios|Programa Fiel Torcedor|61740|49562
+rec_socios|Parque São Jorge (sócios e atividades)|30189|26991
+rec_comercial|Licenciamentos|25545|18974
+rec_outras|Outras receitas|10544|23292
+deducoes|Impostos, contribuições e outras deduções|-53559|-71949
+p.94
+pessoal|Salários, prêmios, encargos e benefícios|-440045|-320200
+pessoal|Direito de imagem|-131134|-108737
+geral|Despesas administrativas|-53697|-39415
+geral|Impostos e taxas|-18060|-56874
+amortizacao|Amortizações e depreciações|-104816|-85572
+geral|Materiais e serviços|-124123|-116346
+jogos|Despesas com jogos|-53148|-43841
+p.95
+geral|Jurídicas e contingências|-65148|-140651
+p.35
+geral|Outras receitas (despesas) operacionais líquidas|5545|38956
+p.95
+rec_atletas|Cessão definitiva de atletas|107405|338421
+custo_atletas|Baixa de atletas|-941|-22130
+custo_atletas|Despesa na cessão de atletas|-17298|-50774
+p.96
+fin_receita|Desconto sobre parcelamento tributário (PGFN, questionado pelo auditor)|217428|0
+fin_receita|Demais receitas financeiras|48957|37139
+fin_despesa|Despesas financeiras|-324492|-316657

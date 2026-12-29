@@ -1,0 +1,43 @@
+resultado_publicado|-114900|-169908
+p.40
+rec_jogos|Bilheteria|69430|51069
+rec_socios|Programa sócio torcedor|51008|32439
+rec_comercial|Patrocínio|280010|50716
+rec_comercial|Publicidade|26403|7145
+rec_comercial|Royalties e licenciamento|25470|15365
+rec_tv_premios|Transmissão fixa e premiações|176486|138072
+rec_atletas|Mecanismo de solidariedade|1855|7684
+rec_atletas|Cessão temporária|1449|3182
+rec_outras|Outros (solidariedade e outros)|3596|0
+rec_outras|Outros|13137|1920
+deducoes|Impostos, contribuições e cancelamentos|-49669|-24878
+p.41
+pessoal|Salários, imagem, encargos e benefícios (custo)|-362276|-200355
+jogos|Custos diretos e indiretos com jogos|-28384|-20788
+amortizacao|Amortizações do intangível|-186647|-82317
+geral|Assessoria e consultoria|-2593|-331
+custo_atletas|Baixa do ativo intangível|-5704|-8375
+jogos|Viagens e hospedagens|-11290|-18939
+jogos|Fretamentos e passagens|-18288|-28929
+geral|Alimentação|-8053|-5707
+amortizacao|Depreciação|-5459|-4601
+jogos|Direito de arena|-8904|-6881
+geral|Manutenção de campos|-1666|-2588
+geral|Segurança e vigilância|-9249|-2050
+geral|Manutenção geral|-26552|-11148
+geral|Taxas de legalização de jogadores|-798|-874
+geral|Outros custos|-4361|-1206
+p.42
+pessoal|Salários, encargos e benefícios (administrativo)|-4601|-13367
+geral|Serviços de terceiros|-587|-12358
+amortizacao|Amortizações (administrativo)|-1608|-26644
+geral|Despesas comerciais|-367|0
+geral|Outras despesas administrativas|-3061|-12549
+custo_atletas|Baixa do custo de atletas vendidos|-7324|-32886
+rec_outras|Outras receitas operacionais|360|7
+rec_atletas|Transferência de atletas|28364|63978
+geral|Outras despesas operacionais|-533|-228
+geral|Baixa de imobilizado|0|-16
+p.43
+fin_receita|Receitas financeiras|8068|6568
+fin_despesa|Despesas financeiras|-52563|-30037

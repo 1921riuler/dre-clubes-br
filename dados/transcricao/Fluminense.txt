@@ -1,0 +1,27 @@
+resultado_publicado|51585|114
+p.49
+rec_tv_premios|Direitos de transmissão e premiações|580068|166696
+rec_comercial|Patrocínios|78341|78274
+rec_socios|Programa sócio torcedor|59684|69864
+rec_jogos|Bilheteria e outras receitas em jogos|35895|29192
+rec_extraordinaria|Receitas extraordinárias|0|27121
+rec_outras|Outras (futebol)|7640|22369
+rec_socios|Quadro social|20567|14259
+rec_outras|Escolinhas e outras (clube social)|6869|8232
+deducoes|Impostos, contribuições e direito de arena|-30519|-16383
+p.26 e 50
+pessoal|Remunerações, salários, encargos, imagem e benefícios|-521663|-371159
+jogos|Transporte e outros gastos com jogos|-88419|-71975
+custo_atletas|Comissões sobre vendas de direitos econômicos|-52073|-23219
+geral|Demais serviços de terceiros (inclui comissões em contratos)|-36868|-20899
+p.26
+geral|Provisão para contingências|-30861|-9569
+amortizacao|Amortizações e baixas dos direitos de jogadores|-84353|-32632
+amortizacao|Depreciação e amortização de outros ativos|-6762|-4440
+geral|Tributos sobre operações de câmbio|-17667|-5248
+equivalencia|Resultado de equivalência patrimonial|7505|-1865
+geral|Gastos gerais|-54138|-52295
+rec_atletas|Cessão de direitos econômicos e solidariedade|233378|268169
+custo_atletas|Custo da cessão e baixa de intangível|-6255|-5720
+fin_receita|Receitas financeiras|119244|10232
+fin_despesa|Despesas financeiras|-168029|-78890

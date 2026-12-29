@@ -1,0 +1,31 @@
+resultado_publicado|-29704|-26818
+p.36
+rec_jogos|Bilheteria|2707|1201
+rec_comercial|Patrocínio|16065|11671
+rec_atletas|Negociação de atletas|4408|92
+rec_socios|Sócio torcedor|5281|4562
+rec_comercial|Royalties, marca e produtos|13|9
+rec_tv_premios|Venda de direito de transmissão|9552|6119
+rec_tv_premios|Participação na Copa do Brasil e Catarinense|777|0
+rec_outras|Categoria de base, fomento, Timemania e outras|3714|2639
+rec_atletas|Mecanismo de solidariedade|43|664
+deducoes|Deduções tributárias e sindicais|-9434|-1131
+p.37
+pessoal|Salários, encargos, luvas, premiações e despesas médicas|-35405|-15674
+custo_atletas|Transferências, direitos econômicos e empréstimos|-2158|-375
+geral|Manutenção|-2783|-1106
+jogos|Jogos e competições|-4380|-11858
+p.38
+geral|Serviços de terceiros (inclui comissões)|-6899|-6404
+pessoal|Direito de imagem|-7303|-13629
+p.8 (DRE)
+amortizacao|Depreciação|-769|-763
+geral|Tributárias|-648|-252
+p.39
+geral|Gerais e administrativas|-3458|-2316
+rec_extraordinaria|Descontos da recuperação judicial e reversão de provisões|13884|220
+rec_outras|Outras receitas, doações e subvenções|1186|507
+geral|Provisão para contingências e outras despesas|-16733|-1963
+p.40
+fin_receita|Receitas financeiras|4142|1685
+fin_despesa|Despesas financeiras|-1506|-716

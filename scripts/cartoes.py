@@ -20,22 +20,31 @@ I = {c: ind(v['anos']['2025']) for c, v in D.items()}
 mi = lambda v: ('+' if v > 0 else '') + E.n(v)
 SITE, FONTE = '1921riuler.github.io/dre-clubes-br', 'Fonte: demonstrações financeiras dos clubes, 2025.'
 
-def cartao(i, titulo, sub, itens, nota, **kw):
+def cartao(i, titulo, sub, itens, nota, fmt, zero=True):
     fig, ax = E.cartao(titulo, sub, SITE, FONTE, pag=i, total=3)
-    E.ranking(ax, itens, y0=520, passo=108, altura=56, x_barra=330, larg=620, tam=26, **kw)
-    E.nota(ax, nota, y=1090)
+    if zero:
+        E.ranking(ax, itens, y0=420, passo=42, altura=30, x_barra=380, larg=560, tam=18, zero=True, fmt=fmt)
+    else:
+        mx = max(v for _, v, _ in itens)
+        for k, (r, v, cor) in enumerate(itens):
+            y = 420 + k * 42
+            ax.text(70, y + 15, r, fontproperties=E.NEG, fontsize=18, color=E.FG, va='center')
+            ax.add_patch(E.plt.Rectangle((300, y), 640 * v / mx, 30, color=cor))
+            ax.text(300 + 640 * v / mx + 12, y + 15, fmt(v), fontproperties=E.NEG, fontsize=18, color=E.FG, va='center')
+    E.nota(ax, nota, y=1100, tam=20)
     E.salvar(fig, R / 'publicacoes' / f'{i}.png')
 
 ordem = lambda k: sorted(I, key=lambda c: -I[c][k])
-cartao(1, 'Quem se paga sem\nvender jogador?', 'Saldo da operação sem atletas e sem receitas extraordinárias, 2025, R$ milhões.',
-       [(c, I[c]['op']) for c in ordem('op')], 'O Mundial de Clubes ajudou Flamengo e Palmeiras: não é receita de todo ano.', zero=True, fmt=mi)
+cartao(1, 'Quem se paga sem\nvender jogador?', f'Operação sem atletas e sem receitas extraordinárias, 2025, R$ milhões. {len(I)} clubes da Série A 2026.',
+       [(c, I[c]['op']) for c in ordem('op')], 'O Mundial de Clubes ajudou Flamengo, Palmeiras, Fluminense e Botafogo: não é receita de todo ano.', mi)
 cartao(2, 'Quanto vai para\nsalários e imagem', 'Parte da receita recorrente líquida, 2025.',
-       [(c, I[c]['folha'], E.WARN) for c in ordem('folha')], 'Quanto maior a fatia, mais o clube depende de vender atletas ou de aporte.', fmt=E.pct)
+       [(c, I[c]['folha'], E.WARN) for c in ordem('folha')], 'Quanto maior a fatia, mais o clube depende de vender atletas ou de aporte.', E.pct, zero=False)
 cartao(3, 'E no fim das\ncontas?', 'Superávit ou prejuízo de 2025, R$ milhões.',
-       [(c, I[c]['res']) for c in ordem('res')], 'No Atlético-MG, pesa o resultado financeiro: R$ 854 milhões negativos.', zero=True, fmt=mi)
+       [(c, I[c]['res']) for c in ordem('res')], 'No Atlético-MG, pesa o resultado financeiro: R$ 854 milhões negativos.', mi)
 
-legenda = ('Abri as DREs de cinco clubes, linha a linha. Sem vender jogador, Athletico e Atlético-MG não pagam a própria operação, '
-           'em 2024 nem em 2025. O Flamengo é o único que se paga sem vender nos dois anos.')
+sem = sum(I[c]['op'] <= 0 for c in I)
+legenda = (f'Abri as DREs de {len(I)} clubes da Série A, linha a linha. Sem vender jogador, {sem} não pagaram a própria operação em 2025. '
+           'Em 2024, só o Flamengo se pagava.')
 tags = '#futebol #financas #dados #brasileirao'
 (R / 'legenda.md').write_text(f'{legenda}\n\n{tags}\n', encoding='utf-8')
 n = 3

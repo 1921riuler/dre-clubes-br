@@ -1,0 +1,27 @@
+resultado_publicado|-154624|-246545
+p.2
+rec_tv_premios|Transmissão de imagem e luvas|185757|112788
+rec_socios|Sócios e bilheteria (publicados juntos)|116810|83183
+rec_comercial|Patrocínio, publicidade e marketing|85628|57090
+rec_outras|Filiais, loterias e outras|5143|9521
+deducoes|Impostos, custos e deduções de venda|-25768|-24928
+pessoal|Pessoal, encargos e benefícios (custo)|-295606|-269217
+custo_atletas|Negociações|-16801|-4686
+jogos|Viagens|-40872|-30952
+geral|Outros custos|-42059|-26092
+pessoal|Pessoal (administrativo)|-15969|-13663
+geral|Demais gerais e administrativas|-25161|-23747
+geral|Despesas de serviços|-26020|-17322
+p.1 (DRE)
+geral|Despesas tributárias|-1576|-1595
+geral|Perda na recuperação de créditos de sócios|-8434|-5511
+p.2
+rec_extraordinaria|Reversão de provisões|8890|5209
+rec_atletas|Negociação de direitos contratuais|168944|35693
+custo_atletas|Custos e baixas na negociação|-70720|-16110
+geral|Processos cíveis, trabalhistas, fiscais e partes relacionadas|-7000|-18639
+p.1 (DRE)
+amortizacao|Depreciação|-3165|-2477
+amortizacao|Amortização de direitos de jogadores|-144833|-98430
+fin_receita|Receitas financeiras|3043|2615
+fin_despesa|Despesas financeiras e variação cambial|-4855|725

@@ -1,0 +1,58 @@
+resultado_publicado|56981|-287640
+p.21
+rec_atletas|Negociação de atestados liberatórios de atletas|283756|93370
+rec_tv_premios|Direitos de transmissão de TV e premiações|245095|239421
+rec_comercial|Publicidade e patrocínio (futebol)|121386|72269
+rec_socios|Projeto sócio torcedor|56243|51652
+rec_jogos|Arrecadação de jogos|64176|96098
+rec_comercial|Licenciamento da marca|32743|26823
+rec_outras|Outras receitas (futebol)|32549|8812
+rec_socios|Contribuições e taxas|53744|49008
+rec_outras|Departamentos e esportes amadores|16025|14264
+rec_outras|Festas e eventos sociais|814|684
+rec_outras|Aluguéis e patrocínios (social)|3488|8994
+rec_comercial|Patrocínios (esportes profissionais)|0|2495
+rec_jogos|Camarotes e cadeiras cativas|16788|12428
+rec_comercial|Publicidade (estádio)|70086|33172
+rec_jogos|Aluguéis (estádio)|17286|16283
+rec_jogos|Outras receitas (estádio)|14782|11625
+rec_outras|Outras receitas (administrativas)|56074|0
+deducoes|Direito de arena|-11114|-9826
+p.22 (futebol)
+pessoal|Pessoal|-225701|-204087
+pessoal|Encargos trabalhistas|-28942|-25052
+pessoal|Benefícios|-9297|-7749
+pessoal|Prêmios|-8649|-28829
+pessoal|Direito de uso de imagem|-102509|-109859
+amortizacao|Amortização de atletas formados|-7335|-14687
+amortizacao|Amortização e baixa de contratos de atletas|-97549|-83123
+jogos|Mecanismo de solidariedade|-50|-127
+jogos|Arbitragens, federações e confederações|-6008|-7094
+jogos|Despesas com jogos|-59190|-70936
+custo_atletas|Intermediações em negociações de atletas|-31350|-4025
+geral|Água, luz e telefone|-2339|-2316
+geral|Manutenções|-1201|-1249
+amortizacao|Depreciação e amortização (futebol)|-5435|-4140
+geral|Gerais|-9431|-104763
+geral|Materiais|-18426|-18619
+geral|Serviços|-37118|-25517
+geral|Contingências|-49073|-14730
+geral|Resultado com baixa de bens|0|26
+geral|Tributos|-29358|-27015
+p.22 (sociais e esportes)
+pessoal|Pessoal, encargos, benefícios e prêmios (social)|-33123|-33394
+jogos|Arbitragens, jogos e festas (social)|-12907|-14265
+amortizacao|Depreciação e amortização (social)|-2754|-2731
+geral|Demais despesas sociais|-28224|-24267
+p.23 (estádio)
+pessoal|Pessoal, encargos, benefícios e prêmios (estádio)|-4720|-4593
+amortizacao|Depreciação e amortização (estádio)|-5367|-5257
+geral|Demais despesas do estádio|-19247|-20490
+p.23 (administrativas)
+pessoal|Pessoal, encargos, benefícios e prêmios (administrativo)|-30554|-28774
+amortizacao|Depreciação e amortização (administrativo)|-1140|-805
+geral|Demais despesas administrativas|-24738|-24450
+p.23
+fin_receita|Receitas financeiras|14731|3285
+fin_despesa|Despesas financeiras|-116041|-96671
+fin_despesa|Resultado líquido em cotas de fundos|-23895|-8909

@@ -1,0 +1,31 @@
+resultado_publicado|-25418|-41305
+p.39
+rec_tv_premios|Direitos de transmissão de TV|114552|84237
+rec_comercial|Patrocínios e publicidades|38129|42380
+rec_jogos|Arrecadação de jogos|9077|10486
+rec_tv_premios|Luvas contratuais de transmissão|0|6333
+rec_outras|Premiações e outras (inclui sócio torcedor)|32404|38352
+rec_outras|Receitas diversas|6047|2613
+deducoes|Impostos, contribuições e descontos|-15795|-7579
+p.40-41
+pessoal|Pessoal|-95228|-77463
+jogos|Viagens e estadias|-8700|-7831
+geral|Demais gerais e administrativas|-26146|-30097
+p.7 (DRE)
+geral|Serviços|-9959|-6334
+geral|Tributárias, juros e multas fiscais|-17203|-22064
+amortizacao|Amortização de atletas (profissionais e base)|-10979|-3984
+amortizacao|Depreciação e amortização|-1123|-938
+geral|Contingências cíveis e trabalhistas|1272|-23716
+p.42
+pessoal|Direito de imagem e luvas|-47973|-29008
+jogos|Despesas com jogos|-16755|-7792
+custo_atletas|Empréstimos e intermediação de atletas|-7436|-2749
+geral|Demais despesas diretas|-10019|-6838
+p.43
+rec_atletas|Transações com atletas|52980|1970
+custo_atletas|Custo das transações com atletas|-10208|-905
+rec_outras|Outras receitas e despesas líquidas|6737|5593
+p.42
+fin_receita|Receitas financeiras|457|204
+fin_despesa|Despesas financeiras|-9549|-6175
